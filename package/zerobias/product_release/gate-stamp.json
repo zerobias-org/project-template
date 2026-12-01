@@ -1,9 +1,8 @@
 {
   "version": "1.0.0-uat.0",
-  "branch": "fix/product-release-gate-stamp",
+  "branch": "chore/prod-gate-stamps",
   "sourceHash": "f4baae5a045b56210d8d21771ade8d7e5f22ed6fd3cd8d3b25ca1da5397ae92c",
   "testHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "dataloaderEnv": "dev",
   "tasks": {
     "validate": "passed",
     "lint": "passed",
