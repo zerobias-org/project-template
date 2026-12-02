@@ -1,6 +1,6 @@
 {
   "name": "@zerobias-org/project-template-bundle",
-  "version": "0.0.0",
+  "version": "0.0.1",
   "description": "All installable ZeroBias project templates",
   "author": "team@zerobias.com",
   "license": "ISC",
@@ -18,5 +18,12 @@
     "import-artifact": "bundle",
     "dataloader-version": "1.0.0"
   },
-  "dependencies": {}
+  "dependencies": {
+    "@zerobias-org/project-template-zerobias-audit_readiness": "1.0.0",
+    "@zerobias-org/project-template-zerobias-openspec": "1.0.0",
+    "@zerobias-org/project-template-zerobias-product_management": "1.0.0",
+    "@zerobias-org/project-template-zerobias-product_release": "1.0.0",
+    "@zerobias-org/project-template-zerobias-requirements_program": "1.0.0",
+    "@zerobias-org/project-template-zerobias-spec_kit": "1.0.0"
+  }
 }
