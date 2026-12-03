@@ -1,7 +1,7 @@
 {
   "version": "1.0.0-uat.0",
-  "branch": "feat/audit-readiness-template",
-  "sourceHash": "b3f3fc66217babc89e028837314ccc613350f4f71708e1d2ca0d4990b69f4df5",
+  "branch": "feat/pm-docs-and-rdf-compass",
+  "sourceHash": "573671d7f08d1ea49ead074e1ae3f210545489d9eec0c3a753d11e3b4dd7a8da",
   "testHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "tasks": {
     "validate": "passed",

@@ -25,7 +25,7 @@ Read the live project. People change boards, notebooks and folders after the pro
 | Auditor Requests board | `task` | One `task` per auditor request |
 | Decisions & Questions board | `pmQuestion`, `pmDecision`, `task` | Scope, period, audit firm, risk acceptance |
 | Notes notebooks | Status updates, Auditor meetings, Walkthrough notes | Meetings with the auditor and control walkthroughs |
-| Documents folders | Scope, Policies, Evidence, Auditor Requests, Reports, Archive, Skills | `Scope/scope.md` and `Scope/audit-calendar.md` are the plan. `Skills` holds this skill |
+| Documents folders | Scope, Policies, Evidence, Auditor Requests, Reports, Archive, Skills | `Scope/audit-calendar.md` is the plan. `Skills` holds this skill |
 
 ## The work
 
@@ -33,8 +33,13 @@ Never copy text from SOC 2, ISO 27001 or another framework into a task or a docu
 
 ### Scope and calendar
 
-1. Ask the user for the framework, the report type, the systems in scope and the audit period.
-2. Fill in `Scope/scope.md`. Close `Confirm the audit scope and period` when the user agrees.
+The scope is data in ZeroBias: the boundary that holds this project, and the boundary's standard baseline for the framework.
+
+1. Read the project with `platform.Project.get`. Read its `boundaryId`.
+2. If the project has no boundary, ask the user which boundary the audit covers. Move the project there with `platform.Project.move` and `boundaryId`. Ask the user first.
+3. List the boundary's standard baselines with `platform.Boundary.listStandardBaselines`. If the framework is not there, tell the user to add it to the boundary. Do not add it yourself.
+4. List the in-scope elements with `platform.Boundary.listStandardBaselineElements`. Ask the user to confirm them.
+5. Record the report type and the audit period in the description of `Confirm the audit scope and period`. Close it when the user agrees.
 3. Fill in `Scope/audit-calendar.md` with the readiness, fieldwork and report dates. Close `Choose the audit firm` when the firm and dates are agreed.
 
 ### Gap analysis and remediation
@@ -45,13 +50,13 @@ Never copy text from SOC 2, ISO 27001 or another framework into a task or a docu
 
 ### Evidence
 
-1. Create one `task` on Evidence for each control that needs evidence. Name it `<control-id>: <evidence>`.
-2. Put the evidence files in `Evidence/<control-id>/`. Name each file with its date.
+1. Create one `task` on Evidence for each control that needs evidence. Name it `<control-id>: <evidence>`. When the evidence answers an auditor request, link the evidence task to the request task with the link type `satisfies`.
+2. Put the evidence files in `Evidence/<control-id>/`. Name each file with its date. Link each file to its evidence task with the link type `evidence_for`.
 3. Close the task when the files are in place. Do not judge whether evidence is sufficient. That is the auditor's decision.
 
 ### Auditor requests
 
-1. Create one `task` on Auditor Requests for each request. Use the auditor's request id in the name.
+1. Create one `task` on Auditor Requests for each request. Use the auditor's request id in the name. Each evidence task that answers it links to it with `satisfies`.
 2. Put the response files in `Auditor Requests/<request-id>/`.
 3. Comment with what you sent and when. Close the task when the auditor accepts it.
 
@@ -75,6 +80,7 @@ Never copy text from SOC 2, ISO 27001 or another framework into a task or a docu
   - For a subtask, set `parentId`. A subtask uses its parent's board. You cannot change the parent later.
 - **Change status:** call `platform.Task.get` and read `nextTransitions`. Then call `platform.Task.update` with `id` and `updateTask: { transitionId }`. Some status changes need two transitions. If no transition goes to the status, tell the user.
 - **Add a comment:** `platform.Task.addComment`.
+- **Link two resources:** call `hydra.Resource.listResourceLinkTypes` with the source resource `id`, and pick the link type by name and target type. Then call `hydra.Resource.linkResources` with the source `id` and `{ linkType, toResource }`. Example: an evidence task `satisfies` an auditor request task.
 - **Move a task to another board:** `platform.Task.moveToBoard`. The target board must allow the task's activity.
 
 ### Notes and Documents

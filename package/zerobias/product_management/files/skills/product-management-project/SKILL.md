@@ -25,9 +25,20 @@ Read the live project. People change boards, notebooks and folders after the pro
 | Mockups board | `task` | Mockup work |
 | Risks & Dependencies board | `task` | Risks and dependencies |
 | Notes notebooks | Status updates, Meeting notes, Items | Written updates and notes |
-| Documents folders | Specs, Mockups, Reviews, Diagrams, Meetings, Archive, Skills | Files. `Skills` holds this skill as `product-management-project-SKILL.md` |
+| Documents folders | Specs, Research, Mockups, Reviews, Diagrams, Meetings, Archive, Skills | Files. `Skills` holds this skill as `product-management-project-SKILL.md` |
 
 The starter task `Spec: <project name>` is the product spec. Put each feature spec under it as a subtask.
+
+The project starts with these documents:
+
+| File | Use |
+|---|---|
+| `Specs/PRD.md` | The product requirements for the starter spec task: problem, users, scope and non-scope, requirements, success measures, phases, open questions |
+| `Specs/VISION.md` | Who the product is for, the problem, why us, and what it is not |
+| `Specs/PERSONAS.md` | One section for each persona |
+| `Research/COMPETITIVE.md` | The overview of competitors and alternatives |
+
+These documents list task codes. The tasks hold the data: a requirement is a `pmStory` or a feature `pmSpec` task, an open question is a `pmQuestion` task, and a competitor review is a `pmResearch` task. When you add one of these tasks, add its code to the document. Do not copy the task text into the document.
 
 A release can also be its own `phase` project under this product, with a fixed term. Other products can sit under this product as sub-projects.
 

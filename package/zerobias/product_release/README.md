@@ -10,11 +10,11 @@ A project made from it is a `phase` with a `fixed-term` lifecycle. Create it und
 |---|---|
 | Boards | **Release** (the default board): `pmRelease`, `pmStory`, `task`. **Launch**: `task`. **Decisions & Questions**: `pmQuestion`, `pmDecision`, `task`. |
 | Notes | The notebooks Release meetings and Status updates |
-| Documents | The folders Release Notes, Test Results, Launch, Archive and Skills |
-| Starter files | `OPERATING.md` in the Documents root; `Release Notes/CHANGELOG.md`; `Skills/product-release-SKILL.md` (the `product-release` skill) |
+| Documents | The folders Test Results, Launch, Archive and Skills |
+| Starter files | `OPERATING.md` in the Documents root; `Skills/product-release-SKILL.md` (the `product-release` skill) |
 | Starter tasks | `Release: <project name>`; `Freeze the release scope`; `Write the release notes`; `Launch review` |
 
-The product's specs and backlog stay in the product's project. The release project holds only the work of this release. `CHANGELOG.md` follows the [Keep a Changelog](https://keepachangelog.com/) format.
+The product's specs and backlog stay in the product's project. The release project holds only the work of this release. The release notes are in the `Release: <project name>` task, the one source for them. They follow the [Keep a Changelog](https://keepachangelog.com/) headings.
 
 You can change the boards, notebooks and folders after the project exists. The project type and lifecycle never
 change.

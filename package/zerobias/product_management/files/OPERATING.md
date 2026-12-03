@@ -14,8 +14,9 @@ This file is for the AI agent that helps you run this project. Give it this file
 - **Boards:** Specs & Stories (the default board), Decisions & Questions, Mockups, Risks & Dependencies.
 - **Activities:** Specs & Stories allows `pmSpec`, `pmStory`, `pmRelease` and `task`. Decisions & Questions allows `pmQuestion`, `pmDecision`, `pmResearch` and `task`. Mockups and Risks & Dependencies allow `task`.
 - **Notes notebooks:** Status updates, Meeting notes, Items.
-- **Documents folders:** Specs, Mockups, Reviews, Diagrams, Meetings, Archive, Skills. This file is in the Documents root.
-- **Starter task:** `Spec: ${projectName}` on Specs & Stories. Feature specs are its subtasks.
+- **Documents folders:** Specs, Research, Mockups, Reviews, Diagrams, Meetings, Archive, Skills. This file is in the Documents root.
+- **Starter documents:** `Specs/PRD.md` (the product requirements), `Specs/VISION.md`, `Specs/PERSONAS.md` and `Research/COMPETITIVE.md`.
+- **Starter task:** `Spec: ${projectName}` on Specs & Stories. Its spec is `Specs/PRD.md`. Feature specs are its subtasks.
 - **Sub-projects:** other products can sit under this product. A release can be a `phase` project under it.
 
 People can change the boards, notebooks and folders after the project exists. Read the live project before you act. Do not trust this list.

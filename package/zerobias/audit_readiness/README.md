@@ -11,10 +11,14 @@ A project made from it is an `assessment` with a `fixed-term` lifecycle: it ends
 | Boards | **Gaps & Remediation** (the default board): `task`. **Evidence**: `task`. **Auditor Requests**: `task`. **Decisions & Questions**: `pmQuestion`, `pmDecision`, `task`. |
 | Notes | The notebooks Status updates, Auditor meetings and Walkthrough notes |
 | Documents | The folders Scope, Policies, Evidence, Auditor Requests, Reports, Archive and Skills |
-| Starter files | `OPERATING.md` in the Documents root; `Scope/scope.md`; `Scope/audit-calendar.md`; `Skills/audit-readiness-SKILL.md` (the `audit-readiness` skill) |
+| Starter files | `OPERATING.md` in the Documents root; `Scope/audit-calendar.md`; `Skills/audit-readiness-SKILL.md` (the `audit-readiness` skill) |
 | Starter tasks | `Confirm the audit scope and period`; `Choose the audit firm`; `Gap analysis: <project name>`; `Schedule the auditor kickoff` |
 
-The template does not copy text from SOC 2, ISO 27001 or any other framework. Those texts belong to their publishers. Link the project to the framework in the ZeroBias catalog by hand. The boards use `task` for gaps, evidence and auditor requests.
+The scope is data, not a document. Create the project in the boundary that the audit covers, or move it there. The boundary's standard baseline for the framework, and its in-scope elements, are the audit scope.
+
+Each evidence task links to the auditor request task it answers with the link type `satisfies`. Each evidence file links to its evidence task with `evidence_for`.
+
+The template does not copy text from SOC 2, ISO 27001 or any other framework. Those texts belong to their publishers. The boards use `task` for gaps, evidence and auditor requests.
 
 You can change the boards, notebooks and folders after the project exists. The project type and lifecycle never
 change.

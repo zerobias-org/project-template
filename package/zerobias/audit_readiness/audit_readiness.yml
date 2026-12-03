@@ -34,9 +34,6 @@ documents:
     - name: OPERATING.md
       path: files/OPERATING.md
     - folder: Scope
-      name: scope.md
-      path: files/scope.md
-    - folder: Scope
       name: audit-calendar.md
       path: files/audit-calendar.md
     - folder: Skills
@@ -46,7 +43,7 @@ tasks:
   - board: decisions
     name: Confirm the audit scope and period
     activity: pmDecision
-    description: Decide the framework, the systems in scope and the audit period. Record them in Documents/Scope/scope.md.
+    description: Put this project in the boundary that the audit covers. Check that the boundary has the framework standard baseline and that its in-scope elements are right. Record the report type and the audit period in this task.
   - board: decisions
     name: Choose the audit firm
     activity: pmDecision
