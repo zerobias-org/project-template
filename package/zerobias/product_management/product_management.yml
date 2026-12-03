@@ -29,7 +29,7 @@ notes:
     - name: Meeting notes
     - name: Items
 documents:
-  folders: [Specs, Research, Mockups, Reviews, Diagrams, Meetings, Archive, Skills]
+  folders: [Specs, Research, Mockups, Reviews, Diagrams, Meetings, Archive, Skills, About this template]
   files:
     - name: OPERATING.md
       path: files/OPERATING.md
@@ -48,6 +48,12 @@ documents:
     - folder: Skills
       name: product-management-project-SKILL.md
       path: files/skills/product-management-project/SKILL.md
+    - folder: About this template
+      name: README.md
+      path: files/about/README.md
+    - folder: About this template
+      name: tutorial.json
+      path: files/about/tutorial.json
 tasks:
   - board: specs
     name: 'Spec: ${projectName}'
