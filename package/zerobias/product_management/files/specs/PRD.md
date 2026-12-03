@@ -32,11 +32,7 @@ The product spec task `Spec: ${projectName}` on the Specs & Stories board points
 
 ## Requirements
 
-Each requirement is a `pmStory` or a feature `pmSpec` task. List the task code here. Do not copy the task text into this file.
-
-| Task | Requirement | Persona | Priority |
-|---|---|---|---|
-| <task code> | <one sentence> | <persona> | <must, should or could> |
+The requirements are the `pmStory` and feature `pmSpec` tasks under the spec task `Spec: ${projectName}` on Specs & Stories. Do not list them here.
 
 ## Success measures
 
@@ -44,16 +40,12 @@ Each requirement is a `pmStory` or a feature `pmSpec` task. List the task code h
 |---|---|---|---|
 | <measure> | <baseline> | <target> | <data source> |
 
+When PM Objective (`pmObjective`) tasks are on the boards, these measures move to them.
+
 ## Phases
 
-| Phase | What ships | Release |
-|---|---|---|
-| 1 | <capabilities> | <release project or `pmRelease` task> |
+The phases are the PM Release (`pmRelease`) tasks. The roadmap view shows them. Do not list them here.
 
 ## Open questions
 
-Each open question is a `pmQuestion` task on the Decisions & Questions board. List the task code here.
-
-| Task | Question |
-|---|---|
-| <task code> | <question> |
+The open questions are the `pmQuestion` tasks on the Decisions & Questions board. Do not list them here.
