@@ -38,7 +38,7 @@ The project starts with these documents:
 | `Specs/PERSONAS.md` | One section for each persona |
 | `Research/COMPETITIVE.md` | The overview of competitors and alternatives |
 
-The tasks hold the data, not the documents. `PRD.md` lists no tasks: the requirements are the `pmStory` and feature `pmSpec` tasks under the spec task, the phases are the `pmRelease` tasks, and the open questions are the `pmQuestion` tasks on Decisions & Questions. `PERSONAS.md` and `COMPETITIVE.md` name the `pmResearch` tasks that support them. Do not copy task text into a document.
+The tasks hold the data, not the documents. `PRD.md` lists no tasks: the requirements are the `pmStory` and feature `pmSpec` tasks under the spec task, the phases are the `pmRelease` tasks, and the open questions are the `pmQuestion` tasks on Decisions & Questions. The research behind `PERSONAS.md` and `COMPETITIVE.md` is the `pmResearch` tasks on Decisions & Questions. No document lists tasks. Do not copy task text into a document.
 
 A release can also be its own `phase` project under this product, with a fixed term. Other products can sit under this product as sub-projects.
 
