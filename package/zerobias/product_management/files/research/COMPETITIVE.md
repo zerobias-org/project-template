@@ -2,7 +2,7 @@
 
 Project id: `${projectId}`
 
-Each competitor review is a `pmResearch` task on the Decisions & Questions board. Put the task code in the table. Put the findings in the task. This file is the overview.
+The competitor reviews are the `pmResearch` tasks on the Decisions & Questions board. The findings are in those tasks. Do not list them here. This file is the overview.
 
 | | |
 |---|---|
@@ -10,9 +10,9 @@ Each competitor review is a `pmResearch` task on the Decisions & Questions board
 
 ## Competitors
 
-| Competitor | Research task | Who they serve | Strengths | Weaknesses | Pricing |
-|---|---|---|---|---|---|
-| <name> | <task code> | <customers> | <strengths> | <weaknesses> | <model> |
+| Competitor | Who they serve | Strengths | Weaknesses | Pricing |
+|---|---|---|---|---|
+| <name> | <customers> | <strengths> | <weaknesses> | <model> |
 
 ## Alternatives people use today
 

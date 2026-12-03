@@ -2,7 +2,7 @@
 
 Project id: `${projectId}`
 
-Write one section for each persona. Base each persona on research: link the `pmResearch` tasks on the Decisions & Questions board that support it.
+Write one section for each persona. Base each persona on research. The research is the `pmResearch` tasks on the Decisions & Questions board. Do not list them here.
 
 ## <Persona name>
 
@@ -10,7 +10,6 @@ Write one section for each persona. Base each persona on research: link the `pmR
 |---|---|
 | Role | <job title or role> |
 | Organization | <kind and size of organization> |
-| Research | <`pmResearch` task codes> |
 
 **Goals**
 
