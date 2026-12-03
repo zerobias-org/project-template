@@ -13,16 +13,15 @@ This file is for the AI agent that helps you run this project. Give it this file
 
 | Work | Board | Activity | Document |
 |---|---|---|---|
-| A requirement | Requirements (the default board) | `pmSpec`, one per requirement, under the baseline task | `Requirements/requirements.md` says how to write it |
+| A requirement or a set of requirements | Requirements (the default board) | `pmSpec`, one per requirement, under the baseline task | `Requirements/requirements.md` |
 | An open question about a requirement | Requirements, or Decisions & Questions | `pmQuestion` | |
-| A decision, such as a new requirement version or an exception | Decisions & Questions | `pmDecision`, linked from the requirement task with `informed_by` | `Exceptions/<project>-<REQ-id>.md` for an exception |
+| A decision, such as a new requirement version or an exception | Decisions & Questions | `pmDecision` | `Exceptions/<project>-<REQ-id>.md` for an exception |
 | Research for a requirement | Decisions & Questions | `pmResearch` | `Guidance/` |
 | Measuring one project | Conformance | `task`, one per measured project | `Conformance Reports/<project>-<YYYY-MM-DD>.md` |
 
 - **Notes notebooks:** Program meetings, Status updates.
 - **Documents folders:** Requirements, Guidance, Conformance Reports, Exceptions, Archive, Skills. This file is in the Documents root.
-- **Starter files:** `Requirements/requirements.md` (the guide to writing a requirement), `Conformance Reports/conformance-report-template.md`.
-- **The requirements are tasks.** Each one is a `pmSpec` subtask of `Requirements baseline: ${projectName}`. The guide file holds no requirements.
+- **Starter files:** `Requirements/requirements.md` (the requirement register), `Conformance Reports/conformance-report-template.md`.
 - **Starter tasks:** `Charter: ${projectName}`, `Requirements baseline: ${projectName}`, `Choose the first projects to measure`.
 
 People can change the boards, notebooks and folders after the project exists. Read the live project before you act. Do not trust this list.

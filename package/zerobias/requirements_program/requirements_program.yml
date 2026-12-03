@@ -42,11 +42,11 @@ tasks:
   - board: decisions
     name: 'Charter: ${projectName}'
     activity: pmDecision
-    description: Decide the area this program covers, who owns its requirements, which projects it measures, and the review cycle. Record the charter in this task.
+    description: Decide the area this program covers, who owns its requirements, and which projects it measures. Record the charter in Documents/Requirements/requirements.md.
   - board: requirements
     name: 'Requirements baseline: ${projectName}'
     activity: pmSpec
-    description: Each requirement is a pmSpec subtask of this task. Write each one as Documents/Requirements/requirements.md describes.
+    description: Write the first set of requirements in Documents/Requirements/requirements.md. Each requirement is a pmSpec subtask of this task.
   - board: conformance
     name: Choose the first projects to measure
     activity: task

@@ -24,25 +24,22 @@ Read the live project. People change boards, notebooks and folders after the pro
 | Decisions & Questions board | `pmQuestion`, `pmDecision`, `pmResearch`, `task` | Charter, new requirement versions, exceptions, research |
 | Conformance board | `task`, `pmQuestion` | One `task` per measured project |
 | Notes notebooks | Program meetings, Status updates | Meeting notes and status updates |
-| Documents folders | Requirements, Guidance, Conformance Reports, Exceptions, Archive, Skills | `Requirements/requirements.md` is the guide to writing a requirement. `Skills` holds this skill |
+| Documents folders | Requirements, Guidance, Conformance Reports, Exceptions, Archive, Skills | `Requirements/requirements.md` is the register. `Skills` holds this skill |
 
 ## The work
 
 ### Charter
 
-1. Ask the user for the area, the owner of the requirements, the projects in scope, and the review cycle.
-2. Write the charter in the description of the `Charter: <program name>` task.
-3. Close the task when the user agrees.
+1. Ask the user for the area, the owner of the requirements, and the projects in scope.
+2. Write the charter at the top of `Requirements/requirements.md`.
+3. Comment on the `Charter: <program name>` task. Close it when the user agrees.
 
 ### Requirements
 
-Each requirement is a task. `Requirements/requirements.md` is a guide only. It holds no requirements.
-
-1. List the subtasks of the `Requirements baseline: <program name>` task. Give a new requirement the next id: `REQ-001`, `REQ-002`, and so on. Never reuse or change an id.
-2. Create a `pmSpec` subtask of the baseline task for the requirement. Name it `REQ-<nnn>: <short name>`.
-3. Start its description with the `## Requirement` section from `Requirements/requirements.md`. Fill in `requirementId`, `requirementVersion`, `requirementStatus`, `statement` (one testable statement with SHALL), `rationale`, `source`, `appliesTo` and `measure`. Keep the labels exactly as written.
-4. To change a requirement, create a `pmDecision` task on Decisions & Questions. Link the requirement task to it with the link type `informed_by`. After the decision, edit the requirement section and increase `requirementVersion` by 1.
-5. Do not delete a requirement. Set `requirementStatus` to `retired`.
+1. Read `Requirements/requirements.md`. Give each new requirement the next id: `REQ-001`, `REQ-002`, and so on. Never reuse or change an id.
+2. Write each requirement as one testable statement with SHALL. Add the rationale, the source, what it applies to, and how to measure it.
+3. Create a `pmSpec` subtask of the `Requirements baseline: <program name>` task for each requirement. Name it `REQ-<nnn>: <short name>`.
+4. To change a requirement, create a `pmDecision` task on Decisions & Questions. After the decision, update the register. Increase the requirement's version and add the date. Do not delete a requirement. Mark it retired.
 
 ### Conformance
 
@@ -76,7 +73,6 @@ Each requirement is a task. `Requirements/requirements.md` is a guide only. It h
   - For a subtask, set `parentId`. A subtask uses its parent's board. You cannot change the parent later.
 - **Change status:** call `platform.Task.get` and read `nextTransitions`. Then call `platform.Task.update` with `id` and `updateTask: { transitionId }`. Some status changes need two transitions. If no transition goes to the status, tell the user.
 - **Add a comment:** `platform.Task.addComment`.
-- **Link two resources:** call `hydra.Resource.listResourceLinkTypes` with the source resource `id`, and pick the link type by name and target type. Then call `hydra.Resource.linkResources` with the source `id` and `{ linkType, toResource }`. Example: a requirement task is `informed_by` a decision task.
 - **Move a task to another board:** `platform.Task.moveToBoard`. The target board must allow the task's activity.
 
 ### Notes and Documents
