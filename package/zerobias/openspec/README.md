@@ -10,8 +10,8 @@ A project made from it is `standard` with an `evergreen` lifecycle: the spec liv
 |---|---|
 | Boards | **Changes** (the default board): `pmSpec`, `pmQuestion`, `pmDecision`, `pmResearch`. **Tasks**: `task`, `pmRelease`. |
 | Notes | The notebooks Meeting notes and Status updates |
-| Documents | The folders Specs, Changes, Archive, Templates and Skills |
-| Starter files | `OPERATING.md` in the Documents root; the four OpenSpec templates and their license in `Templates`; `Skills/openspec-project-SKILL.md` (the `openspec-project` skill) |
+| Documents | The folders Specs, Changes, Archive, Templates, Skills and About this template |
+| Starter files | `OPERATING.md` in the Documents root; the four OpenSpec templates and their license in `Templates`; `Skills/openspec-project-SKILL.md` (the `openspec-project` skill); in About this template: `README.md` (for people: what the template made and where to start) and `tutorial.json` (the tutorial the project page shows) |
 | Starter tasks | `Baseline spec: <project name>`; `Propose the first change` |
 
 Each capability gets its own folder, `Specs/<capability>/`, and each change its own folder, `Changes/<change-name>/`. A template cannot make these folders, so the skill makes them. The skill also does the archive step, which merges the delta specs into the living spec.

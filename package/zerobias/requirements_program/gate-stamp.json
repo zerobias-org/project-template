@@ -1,7 +1,7 @@
 {
   "version": "1.0.0-uat.0",
-  "branch": "feat/requirements-program-template",
-  "sourceHash": "ef66c465709d9b1798efefea60710d3b91f87e11b6979068f34fa180993cb1f6",
+  "branch": "feat/template-tutorials",
+  "sourceHash": "d45762182fa82a2c1577e4616858763d77204388c35ffa13105e495387117c25",
   "testHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "tasks": {
     "validate": "passed",

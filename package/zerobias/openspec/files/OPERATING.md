@@ -24,7 +24,8 @@ OpenSpec keeps one living spec of the system in `Specs/`. Each change goes throu
 | Release | Tasks | `pmRelease` | |
 
 - **Notes notebooks:** Meeting notes, Status updates.
-- **Documents folders:** Specs, Changes, Archive, Templates, Skills. This file is in the Documents root.
+- **Documents folders:** Specs, Changes, Archive, Templates, Skills, About this template. This file is in the Documents root.
+- **About this template:** `README.md` tells people what the template made and where to start. `tutorial.json` is the tutorial that the project page shows. Do not edit or delete them unless the user asks.
 - **Templates:** the four OpenSpec templates (`proposal-template.md`, `spec-template.md`, `design-template.md`, `tasks-template.md`) and their license, `LICENSE-openspec.txt` (MIT, Fission AI Inc.).
 - **Starter tasks:** `Baseline spec: ${projectName}` and `Propose the first change`.
 

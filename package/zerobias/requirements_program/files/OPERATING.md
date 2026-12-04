@@ -20,7 +20,8 @@ This file is for the AI agent that helps you run this project. Give it this file
 | Measuring one project | Conformance | `task`, one per measured project | `Conformance Reports/<project>-<YYYY-MM-DD>.md` |
 
 - **Notes notebooks:** Program meetings, Status updates.
-- **Documents folders:** Requirements, Guidance, Conformance Reports, Exceptions, Archive, Skills. This file is in the Documents root.
+- **Documents folders:** Requirements, Guidance, Conformance Reports, Exceptions, Archive, Skills, About this template. This file is in the Documents root.
+- **About this template:** `README.md` tells people what the template made and where to start. `tutorial.json` is the tutorial that the project page shows. Do not edit or delete them unless the user asks.
 - **Starter files:** `Requirements/requirements.md` (the requirement register), `Conformance Reports/conformance-report-template.md`.
 - **Starter tasks:** `Charter: ${projectName}`, `Requirements baseline: ${projectName}`, `Choose the first projects to measure`.
 

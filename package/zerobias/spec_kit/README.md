@@ -13,8 +13,8 @@ time, so it has no end date.
 |---|---|
 | Boards | **Constitution**: decisions, questions and tasks. **Specs** (the default board): specs, stories, questions and decisions. **Plans**: research, decisions, questions and tasks. **Tasks**: tasks and releases |
 | Notes | The notebooks Clarifications, Meeting notes and Status updates |
-| Documents | The folders Constitution, Specs, Templates, Archive and Skills |
-| Starter files | `OPERATING.md` in the Documents root; `Constitution/constitution.md`; the five Spec Kit templates and their license in Templates; the `spec-kit-project` skill as `Skills/spec-kit-project-SKILL.md` |
+| Documents | The folders Constitution, Specs, Templates, Archive, Skills and About this template |
+| Starter files | `OPERATING.md` in the Documents root; `Constitution/constitution.md`; the five Spec Kit templates and their license in Templates; the `spec-kit-project` skill as `Skills/spec-kit-project-SKILL.md`. In About this template: `README.md` (for people: what the template made and where to start) and `tutorial.json` (the tutorial the project page shows) |
 | Starter tasks | `Constitution: <project name>` on Constitution, and `Spec: first feature` on Specs |
 
 Each feature gets its own folder, `Specs/<NNN-feature>/`, which the skill makes at the specify step. You can change the

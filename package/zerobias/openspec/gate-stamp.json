@@ -1,7 +1,7 @@
 {
   "version": "1.0.0-uat.0",
-  "branch": "feat/openspec-template",
-  "sourceHash": "d3521af6c9fea3317c6968771706c8ef023e07d9590baf97dec1f09263fe82e8",
+  "branch": "feat/template-tutorials",
+  "sourceHash": "32ffbcf5ded718313e2057bf9577f2fbdf287d4cc8caccb5324e87561421cd3f",
   "testHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "tasks": {
     "validate": "passed",

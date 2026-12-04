@@ -29,7 +29,7 @@ notes:
     - name: Meeting notes
     - name: Status updates
 documents:
-  folders: [Constitution, Specs, Templates, Archive, Skills]
+  folders: [Constitution, Specs, Templates, Archive, Skills, About this template]
   files:
     - name: OPERATING.md
       path: files/OPERATING.md
@@ -57,6 +57,12 @@ documents:
     - folder: Skills
       name: spec-kit-project-SKILL.md
       path: files/skills/spec-kit-project/SKILL.md
+    - folder: About this template
+      name: README.md
+      path: files/about/README.md
+    - folder: About this template
+      name: tutorial.json
+      path: files/about/tutorial.json
 tasks:
   - board: constitution
     name: 'Constitution: ${projectName}'
