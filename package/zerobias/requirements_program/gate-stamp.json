@@ -1,7 +1,7 @@
 {
   "version": "1.0.0-uat.0",
-  "branch": "feat/template-tutorials",
-  "sourceHash": "d45762182fa82a2c1577e4616858763d77204388c35ffa13105e495387117c25",
+  "branch": "fix/template-tutorial-stamps",
+  "sourceHash": "07db437cfb8e1c1123a7fc8c6e87657f1e044844d0221a6eb99aac01a1e1aece",
   "testHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "tasks": {
     "validate": "passed",
