@@ -1,7 +1,7 @@
 {
   "version": "1.0.0-uat.0",
-  "branch": "feat/pm-docs-and-rdf-compass",
-  "sourceHash": "987a130e400f5b7a7fa18d4a67bda0986df5dca8a53671772fd30a182fc97713",
+  "branch": "feat/pm-tutorial-walkthrough",
+  "sourceHash": "e99a4d169018175b00ab14ebb147c91b2a70e342dda697b51c94bbb67107c9ac",
   "testHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "tasks": {
     "validate": "passed",
