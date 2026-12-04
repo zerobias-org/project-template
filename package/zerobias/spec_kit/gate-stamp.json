@@ -1,7 +1,7 @@
 {
   "version": "1.0.0-uat.0",
-  "branch": "feat/spec-kit-template",
-  "sourceHash": "33a2f48295792cddee2aa90285a047a61c7e2817886002c8778c20b09917d514",
+  "branch": "feat/template-tutorials",
+  "sourceHash": "8454a2d1ec76a7480e3229983cc1d31fab8c433880f1b1af10500a3dc8c9c652",
   "testHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "tasks": {
     "validate": "passed",

@@ -22,7 +22,8 @@ This file is for the AI agent that helps you run this project. Give it this file
 
 - **Parent project:** this release is a `phase` under its product's project. The product's specs and backlog stay there.
 - **Notes notebooks:** Release meetings, Status updates.
-- **Documents folders:** Test Results, Launch, Archive, Skills. This file is in the Documents root.
+- **Documents folders:** Test Results, Launch, Archive, Skills, About this template. This file is in the Documents root.
+- **About this template:** `README.md` tells people what the template made and where to start. `tutorial.json` is the tutorial that the project page shows. Do not edit or delete them unless the user asks.
 - **Starter tasks:** `Release: ${projectName}`, `Freeze the release scope`, `Write the release notes`, `Launch review`.
 
 People can change the boards, notebooks and folders after the project exists. Read the live project before you act. Do not trust this list.

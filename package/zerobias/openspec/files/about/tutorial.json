@@ -1,0 +1,61 @@
+{
+  "format": 1,
+  "id": "openspec",
+  "steps": [
+    {
+      "id": "welcome",
+      "title": "Welcome to ${projectName}",
+      "body": "This project runs on the OpenSpec template. This short tutorial shows you where everything is. Close it at any time, and open it again from the Actions menu."
+    },
+    {
+      "id": "boards",
+      "section": "boards",
+      "target": "project-tab-boards",
+      "title": "Two boards",
+      "body": "Changes is the default board. It holds the spec work, questions, decisions and research for each change. Tasks holds the work that builds each change, and the releases."
+    },
+    {
+      "id": "baseline-task",
+      "section": "boards",
+      "target": "project-tab-boards",
+      "task": "Baseline spec: ${projectName}",
+      "title": "Your first task",
+      "body": "Write the spec of the system as it is today. Make one Specs/<capability>/spec.md in Documents for each capability."
+    },
+    {
+      "id": "change-task",
+      "section": "boards",
+      "target": "project-tab-boards",
+      "task": "Propose the first change",
+      "title": "Propose a change",
+      "body": "Each change starts as a proposal in Changes/<change-name>/proposal.md. Then write its delta specs, design and tasks. When it ships, the deltas merge into the living spec."
+    },
+    {
+      "id": "documents",
+      "section": "documents",
+      "target": "project-tab-documents",
+      "title": "Documents",
+      "body": "Specs holds the living spec. Changes holds one folder for each open change. Archive holds the changes that shipped. Templates has the OpenSpec templates."
+    },
+    {
+      "id": "about-template",
+      "section": "documents",
+      "target": "project-tab-documents",
+      "title": "About this template",
+      "body": "The folder About this template has a README about this template, and this tutorial. OPERATING.md in the Documents root tells your AI agent how to work in this project."
+    },
+    {
+      "id": "notes",
+      "section": "notes",
+      "target": "project-tab-notes",
+      "title": "Notes",
+      "body": "Notes has two notebooks: Meeting notes and Status updates."
+    },
+    {
+      "id": "actions",
+      "target": "project-actions",
+      "title": "Show the tutorial again",
+      "body": "The Actions menu shows this tutorial again, or starts it from the first card."
+    }
+  ]
+}

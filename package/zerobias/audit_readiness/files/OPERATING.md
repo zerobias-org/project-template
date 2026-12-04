@@ -19,7 +19,8 @@ This file is for the AI agent that helps you run this project. Give it this file
 | Period, firm and other decisions | Decisions & Questions | `pmDecision`, `pmQuestion` | `Scope/audit-calendar.md` |
 
 - **Notes notebooks:** Status updates, Auditor meetings, Walkthrough notes.
-- **Documents folders:** Scope, Policies, Evidence, Auditor Requests, Reports, Archive, Skills. This file is in the Documents root.
+- **Documents folders:** Scope, Policies, Evidence, Auditor Requests, Reports, Archive, Skills, About this template. This file is in the Documents root.
+- **About this template:** `README.md` tells people what the template made and where to start. `tutorial.json` is the tutorial that the project page shows. Do not edit or delete them unless the user asks.
 - **Scope:** the boundary that holds this project, and its standard baseline for the framework. The in-scope elements of that baseline are the criteria or controls in scope.
 - **Starter files:** `Scope/audit-calendar.md`.
 - **Starter tasks:** `Confirm the audit scope and period`, `Choose the audit firm`, `Gap analysis: ${projectName}`, `Schedule the auditor kickoff`.

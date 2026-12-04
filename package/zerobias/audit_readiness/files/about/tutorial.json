@@ -1,0 +1,68 @@
+{
+  "format": 1,
+  "id": "audit-readiness",
+  "steps": [
+    {
+      "id": "welcome",
+      "title": "Welcome to ${projectName}",
+      "body": "This project runs on the Compliance audit readiness template. This short tutorial shows you where everything is. Close it at any time, and open it again from the Actions menu."
+    },
+    {
+      "id": "boards",
+      "section": "boards",
+      "target": "project-tab-boards",
+      "title": "Four boards",
+      "body": "Gaps & Remediation is the default board. It holds the gaps and the work that closes them. Evidence, Auditor Requests, and Decisions & Questions hold the rest of the work."
+    },
+    {
+      "id": "scope-task",
+      "section": "boards",
+      "target": "project-tab-boards",
+      "task": "Confirm the audit scope and period",
+      "title": "Start with the scope",
+      "body": "The audit scope is the boundary of this project and its standard baseline. Check the baseline, then record the report type and the audit period in this task."
+    },
+    {
+      "id": "gap-task",
+      "section": "boards",
+      "target": "project-tab-boards",
+      "task": "Gap analysis: ${projectName}",
+      "title": "Gap analysis",
+      "body": "Compare the current controls with the framework. Add each gap as a remediation subtask of this task."
+    },
+    {
+      "id": "evidence",
+      "section": "boards",
+      "target": "project-tab-boards",
+      "title": "Evidence and auditor requests",
+      "body": "Each auditor request is a task on Auditor Requests. Each evidence task on Evidence links to the request it answers with the link type satisfies."
+    },
+    {
+      "id": "documents",
+      "section": "documents",
+      "target": "project-tab-documents",
+      "title": "Documents",
+      "body": "Documents has a folder for each kind of work: Scope, Policies, Evidence, Auditor Requests, Reports and Archive. Scope/audit-calendar.md holds the audit dates."
+    },
+    {
+      "id": "about-template",
+      "section": "documents",
+      "target": "project-tab-documents",
+      "title": "About this template",
+      "body": "The folder About this template has a README about this template, and this tutorial. OPERATING.md in the Documents root tells your AI agent how to work in this project."
+    },
+    {
+      "id": "notes",
+      "section": "notes",
+      "target": "project-tab-notes",
+      "title": "Notes",
+      "body": "Notes has three notebooks: Status updates, Auditor meetings and Walkthrough notes."
+    },
+    {
+      "id": "actions",
+      "target": "project-actions",
+      "title": "Show the tutorial again",
+      "body": "The Actions menu shows this tutorial again, or starts it from the first card."
+    }
+  ]
+}
