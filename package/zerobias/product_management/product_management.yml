@@ -29,10 +29,22 @@ notes:
     - name: Meeting notes
     - name: Items
 documents:
-  folders: [Specs, Mockups, Reviews, Diagrams, Meetings, Archive, Skills]
+  folders: [Specs, Research, Mockups, Reviews, Diagrams, Meetings, Archive, Skills]
   files:
     - name: OPERATING.md
       path: files/OPERATING.md
+    - folder: Specs
+      name: PRD.md
+      path: files/specs/PRD.md
+    - folder: Specs
+      name: VISION.md
+      path: files/specs/VISION.md
+    - folder: Specs
+      name: PERSONAS.md
+      path: files/specs/PERSONAS.md
+    - folder: Research
+      name: COMPETITIVE.md
+      path: files/research/COMPETITIVE.md
     - folder: Skills
       name: product-management-project-SKILL.md
       path: files/skills/product-management-project/SKILL.md
@@ -40,4 +52,4 @@ tasks:
   - board: specs
     name: 'Spec: ${projectName}'
     activity: pmSpec
-    description: The product spec. Feature specs are subtasks.
+    description: The product spec. Write it in Documents/Specs/PRD.md. Feature specs are subtasks.

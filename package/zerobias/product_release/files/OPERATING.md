@@ -18,12 +18,11 @@ This file is for the AI agent that helps you run this project. Give it this file
 | Build, test and fix work | Release | `task` | `Test Results/` |
 | Launch work | Launch | `task` | `Launch/` |
 | Questions and decisions | Decisions & Questions | `pmQuestion`, `pmDecision` | |
-| Release notes | Release | `task` | `Release Notes/CHANGELOG.md` |
+| Release notes | Release | in the `pmRelease` task `Release: ${projectName}` | |
 
 - **Parent project:** this release is a `phase` under its product's project. The product's specs and backlog stay there.
 - **Notes notebooks:** Release meetings, Status updates.
-- **Documents folders:** Release Notes, Test Results, Launch, Archive, Skills. This file is in the Documents root.
-- **Starter files:** `Release Notes/CHANGELOG.md`.
+- **Documents folders:** Test Results, Launch, Archive, Skills. This file is in the Documents root.
 - **Starter tasks:** `Release: ${projectName}`, `Freeze the release scope`, `Write the release notes`, `Launch review`.
 
 People can change the boards, notebooks and folders after the project exists. Read the live project before you act. Do not trust this list.

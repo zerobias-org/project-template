@@ -24,7 +24,7 @@ Read the live project. People change boards, notebooks and folders after the pro
 | Launch board | `task` | Launch work |
 | Decisions & Questions board | `pmQuestion`, `pmDecision`, `task` | Scope questions and decisions |
 | Notes notebooks | Release meetings, Status updates | Meeting notes and status updates |
-| Documents folders | Release Notes, Test Results, Launch, Archive, Skills | `Release Notes/CHANGELOG.md` is the release notes. `Skills` holds this skill |
+| Documents folders | Test Results, Launch, Archive, Skills | `Skills` holds this skill |
 
 ## The work
 
@@ -45,8 +45,9 @@ The release project is a `phase` under the product's project. Read the parent wi
 ### Release notes
 
 1. Read the closed stories of the release.
-2. Write `Release Notes/CHANGELOG.md` in the Keep a Changelog format: a `## [<version>] - <YYYY-MM-DD>` section with `### Added`, `### Changed`, `### Deprecated`, `### Removed`, `### Fixed` and `### Security`. Leave out the empty headings.
-3. Close `Write the release notes` when the user agrees.
+2. Write the release notes in the `Release: <project name>` task, in its release notes part. That task is the one source of the release notes. Do not write them in a document or in another task.
+3. Use the Keep a Changelog headings: `Added`, `Changed`, `Deprecated`, `Removed`, `Fixed` and `Security`. Leave out the empty headings. Put the version and the release date first.
+4. Close `Write the release notes` when the user agrees.
 
 ### Launch
 

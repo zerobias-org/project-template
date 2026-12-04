@@ -1,7 +1,7 @@
 {
   "version": "1.0.0-uat.0",
-  "branch": "chore/prod-gate-stamps",
-  "sourceHash": "527ce63676c1bc3e78c01bb9d6409588573bb5a51e622ba4bb61ad9aacf50c30",
+  "branch": "feat/pm-docs-and-rdf-compass",
+  "sourceHash": "987a130e400f5b7a7fa18d4a67bda0986df5dca8a53671772fd30a182fc97713",
   "testHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "tasks": {
     "validate": "passed",

@@ -14,13 +14,14 @@ This file is for the AI agent that helps you run this project. Give it this file
 | Work | Board | Activity | Document |
 |---|---|---|---|
 | A gap and its remediation | Gaps & Remediation (the default board) | `task`, one per gap, under the gap analysis task | |
-| Collecting evidence for a control | Evidence | `task`, one per control or evidence item | `Evidence/<control-id>/` |
+| Collecting evidence for a control | Evidence | `task`, one per control or evidence item. It links to the auditor request task it answers with `satisfies` | `Evidence/<control-id>/`. Each file links to its evidence task with `evidence_for` |
 | A request from the auditor | Auditor Requests | `task`, one per request | `Auditor Requests/<request-id>/` |
-| Scope, period, firm and other decisions | Decisions & Questions | `pmDecision`, `pmQuestion` | `Scope/scope.md`, `Scope/audit-calendar.md` |
+| Period, firm and other decisions | Decisions & Questions | `pmDecision`, `pmQuestion` | `Scope/audit-calendar.md` |
 
 - **Notes notebooks:** Status updates, Auditor meetings, Walkthrough notes.
 - **Documents folders:** Scope, Policies, Evidence, Auditor Requests, Reports, Archive, Skills. This file is in the Documents root.
-- **Starter files:** `Scope/scope.md`, `Scope/audit-calendar.md`.
+- **Scope:** the boundary that holds this project, and its standard baseline for the framework. The in-scope elements of that baseline are the criteria or controls in scope.
+- **Starter files:** `Scope/audit-calendar.md`.
 - **Starter tasks:** `Confirm the audit scope and period`, `Choose the audit firm`, `Gap analysis: ${projectName}`, `Schedule the auditor kickoff`.
 
 People can change the boards, notebooks and folders after the project exists. Read the live project before you act. Do not trust this list.

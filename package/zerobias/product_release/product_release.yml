@@ -1,7 +1,7 @@
 id: 0a5dbca1-cc86-4684-81a9-856f0574f249
 name: Product release
 description: 'Ship one release of a product: scope, build, test, release notes and launch. A phase project under its product.'
-keywords: [release, product, launch, changelog, phase]
+keywords: [release, product, launch, release-notes, phase]
 projectType: phase
 lifecycle: fixed-term
 skill:
@@ -25,13 +25,10 @@ notes:
     - name: Release meetings
     - name: Status updates
 documents:
-  folders: [Release Notes, Test Results, Launch, Archive, Skills]
+  folders: [Test Results, Launch, Archive, Skills]
   files:
     - name: OPERATING.md
       path: files/OPERATING.md
-    - folder: Release Notes
-      name: CHANGELOG.md
-      path: files/CHANGELOG.md
     - folder: Skills
       name: product-release-SKILL.md
       path: files/skills/product-release/SKILL.md
@@ -47,7 +44,7 @@ tasks:
   - board: release
     name: Write the release notes
     activity: task
-    description: Write Documents/Release Notes/CHANGELOG.md for this release.
+    description: "Write the release notes in the Release notes part of the 'Release: ${projectName}' task. That task is the one source of the release notes."
   - board: launch
     name: Launch review
     activity: task
