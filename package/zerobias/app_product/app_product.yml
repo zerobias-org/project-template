@@ -1,0 +1,106 @@
+id: 4f2fb2b6-8593-4084-9608-35d03887e15e
+name: App Product
+description: 'One app, under a Vendor Portfolio or a Product Suite. The app is the catalog product. Specs, stories, build, review and publish on their own boards. Each release is a Product release project under it.'
+keywords: [app, product, vendor, build, publish, release, product-management]
+projectType: product_management
+lifecycle: evergreen
+skill:
+  name: vendor-app-project
+  description: Operate a Vendor Portfolio, Product Suite or App Product project in ZeroBias — preflight, suites, apps, build, review and publish.
+  url: https://github.com/zerobias-org/project-template/blob/main/package/zerobias/app_product/files/skills/vendor-app-project/SKILL.md
+  install: Copy Documents/Skills/vendor-app-project-SKILL.md to .claude/skills/vendor-app-project/SKILL.md
+boards:
+  - key: specs
+    name: Specs & Releases
+    isDefault: true
+    activities: [pmSpec, pmRelease, pmObjective, pmRequirement, task]
+  - key: stories
+    name: Stories
+    activities: [pmStory]
+  - key: build
+    name: Build
+    activities: [task]
+  - key: publish
+    name: Review & Publish
+    activities: [task]
+  - key: decisions
+    name: Decisions & Questions
+    activities: [pmQuestion, pmDecision, pmResearch, pmFeedback, task]
+  - key: risks
+    name: Risks & Dependencies
+    activities: [pmRisk, task]
+  - key: mockups
+    name: Mockups
+    activities: [task]
+notes:
+  notebooks:
+    - name: Status updates
+    - name: Meeting notes
+    - name: Items
+documents:
+  folders: [Specs, Research, Mockups, App definition, Catalog, Reviews, Archive, Skills, About this template]
+  files:
+    - name: OPERATING.md
+      path: files/OPERATING.md
+    - name: CHARTER.md
+      path: files/CHARTER.md
+    - folder: Specs
+      name: PRD.md
+      path: files/specs/PRD.md
+    - folder: Specs
+      name: VISION.md
+      path: files/specs/VISION.md
+    - folder: Specs
+      name: PERSONAS.md
+      path: files/specs/PERSONAS.md
+    - folder: Research
+      name: COMPETITIVE.md
+      path: files/research/COMPETITIVE.md
+    - folder: App definition
+      name: README.md
+      path: files/app-definition/README.md
+    - folder: Catalog
+      name: CATALOG-LINKS.md
+      path: files/catalog/CATALOG-LINKS.md
+    - folder: Skills
+      name: vendor-app-project-SKILL.md
+      path: files/skills/vendor-app-project/SKILL.md
+    - folder: About this template
+      name: README.md
+      path: files/about/README.md
+    - folder: About this template
+      name: tutorial.json
+      path: files/about/tutorial.json
+tasks:
+  - board: specs
+    name: Write the charter
+    activity: task
+    description: 'Write the one-page charter for ${projectName} in CHARTER.md in the Documents root.'
+  - board: specs
+    name: 'Spec: ${projectName}'
+    activity: pmSpec
+    description: The app spec. Write it in Documents/Specs/PRD.md. Feature specs are subtasks. Stories go on the Stories board and link to their spec with implements.
+  - board: specs
+    name: 'When you are ready to build: link ${projectName} to its catalog product'
+    activity: task
+    description: 'Do this when you are ready to build. A new idea does not wait for it. The app is the catalog product. Add a product package to your fork of zerobias-org/product, or use the product that is in the Catalog. Then make the link in the platform.'
+  - board: build
+    name: Create the app in your fork of zerobias-org/app
+    activity: task
+    description: 'Create the app in your fork, under the folder of your vendor. Follow CREATING_AN_APP.md in the repo. Keep the app definition files in Documents/App definition.'
+  - board: build
+    name: Build, make the nav, check the icons
+    activity: task
+    description: 'Build the app, make its navigation, and add the black, gray and color icons. The loader rejects an app without those three icons.'
+  - board: publish
+    name: Link the app to its frameworks, segments and standards
+    activity: task
+    description: 'Make the links in the platform. Documents/Catalog/CATALOG-LINKS.md says how.'
+  - board: publish
+    name: Publish for review
+    activity: task
+    description: 'Open the PRs: the app in zerobias-org/app, the product in zerobias-org/product, and a new suite in zerobias-org/suite if there is one. ZeroBias UI and backend developers review them.'
+  - board: publish
+    name: 'Wait for ZeroBias: QA green light and release'
+    activity: task
+    description: This step waits for ZeroBias. ZeroBias merges the PRs, gives the QA green light, and moves the app to UAT and production. ZeroBias closes this task. You do not close it.

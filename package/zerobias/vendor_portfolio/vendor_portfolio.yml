@@ -1,0 +1,74 @@
+id: 0ab67d5e-abac-4be0-8c9c-10698a14dd33
+name: Vendor Portfolio
+description: 'The root project for one vendor that builds apps on ZeroBias. A Preflight board takes the vendor from training to a published, reviewed vendor. Product Suite and App Product projects sit under it.'
+keywords: [vendor, portfolio, app, product, preflight, product-management]
+projectType: product_management
+lifecycle: evergreen
+skill:
+  name: vendor-app-project
+  description: Operate a Vendor Portfolio, Product Suite or App Product project in ZeroBias — preflight, suites, apps, build, review and publish.
+  url: https://github.com/zerobias-org/project-template/blob/main/package/zerobias/vendor_portfolio/files/skills/vendor-app-project/SKILL.md
+  install: Copy Documents/Skills/vendor-app-project-SKILL.md to .claude/skills/vendor-app-project/SKILL.md
+boards:
+  - key: preflight
+    name: Preflight
+    isDefault: true
+    activities: [task]
+  - key: apps
+    name: Apps & Roadmap
+    activities: [pmObjective, pmSpec, task]
+  - key: decisions
+    name: Decisions & Questions
+    activities: [pmQuestion, pmDecision, pmResearch, task]
+notes:
+  notebooks:
+    - name: Status updates
+    - name: Meeting notes
+documents:
+  folders: [Vendor, Training, Reviews, Archive, Skills, About this template]
+  files:
+    - name: OPERATING.md
+      path: files/OPERATING.md
+    - name: CHARTER.md
+      path: files/CHARTER.md
+    - folder: Vendor
+      name: VENDOR.md
+      path: files/vendor/VENDOR.md
+    - folder: Skills
+      name: vendor-app-project-SKILL.md
+      path: files/skills/vendor-app-project/SKILL.md
+    - folder: About this template
+      name: README.md
+      path: files/about/README.md
+    - folder: About this template
+      name: tutorial.json
+      path: files/about/tutorial.json
+tasks:
+  - board: preflight
+    name: Complete the app developer training
+    activity: task
+    description: A short course on app kinds, navigation, the component library and publishing. Keep your notes in the Training folder.
+  - board: preflight
+    name: 'Start your app repo: fork zerobias-org/app'
+    activity: task
+    description: Fork zerobias-org/app once. Each new app is made inside the fork, under the folder of your vendor. Read CREATING_AN_APP.md and AGENTS.md in the repo.
+  - board: preflight
+    name: Create or claim your vendor
+    activity: task
+    description: 'New vendor: add a vendor package to your fork of zerobias-org/vendor, run the gate and open a PR. Vendor already in the Catalog: open its Catalog page and select Claim. Record the vendor in Vendor/VENDOR.md.'
+  - board: preflight
+    name: 'Wait for ZeroBias: your vendor is published'
+    activity: task
+    description: This step waits for ZeroBias. ZeroBias merges and loads the vendor PR, or approves the claim, and then closes this task. You do not close it.
+  - board: preflight
+    name: 'Wait for ZeroBias: vendor review'
+    activity: task
+    description: This step waits for ZeroBias. ZeroBias reviews the vendor and closes this task with the result. You do not close it.
+  - board: preflight
+    name: Write the charter
+    activity: task
+    description: 'Write the one-page charter for ${projectName} in CHARTER.md in the Documents root.'
+  - board: apps
+    name: 'Plan the first app for ${projectName}'
+    activity: task
+    description: 'Name the first app and decide whether it sits in a suite. Then create a Product Suite or App Product project under ${projectName}.'
