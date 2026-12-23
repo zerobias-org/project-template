@@ -1,0 +1,62 @@
+id: 2ca9199e-1d62-4b9f-a25c-52e135c47905
+name: Product Suite
+description: 'One suite of apps, under a Vendor Portfolio. App Product projects sit under it. It can link to its catalog suite later.'
+keywords: [suite, product, app, vendor, product-management]
+projectType: product_management
+lifecycle: evergreen
+skill:
+  name: vendor-app-project
+  description: Operate a Vendor Portfolio, Product Suite or App Product project in ZeroBias — preflight, suites, apps, build, review and publish.
+  url: https://github.com/zerobias-org/project-template/blob/main/package/zerobias/product_suite/files/skills/vendor-app-project/SKILL.md
+  install: Copy Documents/Skills/vendor-app-project-SKILL.md to .claude/skills/vendor-app-project/SKILL.md
+boards:
+  - key: roadmap
+    name: Suite Roadmap
+    isDefault: true
+    activities: [pmObjective, pmSpec, pmRelease, task]
+  - key: decisions
+    name: Decisions & Questions
+    activities: [pmQuestion, pmDecision, pmResearch, pmFeedback, task]
+  - key: risks
+    name: Risks & Dependencies
+    activities: [pmRisk, task]
+notes:
+  notebooks:
+    - name: Status updates
+    - name: Meeting notes
+documents:
+  folders: [Specs, Research, Archive, Skills, About this template]
+  files:
+    - name: OPERATING.md
+      path: files/OPERATING.md
+    - name: CHARTER.md
+      path: files/CHARTER.md
+    - folder: Specs
+      name: SUITE.md
+      path: files/specs/SUITE.md
+    - folder: Skills
+      name: vendor-app-project-SKILL.md
+      path: files/skills/vendor-app-project/SKILL.md
+    - folder: About this template
+      name: README.md
+      path: files/about/README.md
+    - folder: About this template
+      name: tutorial.json
+      path: files/about/tutorial.json
+tasks:
+  - board: roadmap
+    name: Write the charter
+    activity: task
+    description: 'Write the one-page charter for ${projectName} in CHARTER.md in the Documents root.'
+  - board: roadmap
+    name: 'Spec: ${projectName}'
+    activity: pmSpec
+    description: The suite spec. Write it in Documents/Specs/SUITE.md.
+  - board: roadmap
+    name: 'Link ${projectName} to its catalog suite'
+    activity: task
+    description: 'Optional. Do it when the suite is in the Catalog. Some functions need the link. Make it in the platform. If the suite is new, add a suite package to your fork of zerobias-org/suite first.'
+  - board: roadmap
+    name: 'Add the first App Product under ${projectName}'
+    activity: task
+    description: Create an App Product project under this suite for the first app.

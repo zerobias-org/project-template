@@ -1,0 +1,90 @@
+{
+  "format": 1,
+  "id": "app-product",
+  "steps": [
+    {
+      "id": "welcome",
+      "title": "Welcome to ${projectName}",
+      "body": "This project is one app. The app is the catalog product. This short tutorial shows you where everything is. Close it at any time, and open it again from the Actions menu."
+    },
+    {
+      "id": "boards",
+      "section": "boards",
+      "target": "project-tab-boards",
+      "title": "Seven boards",
+      "body": "Specs & Releases is the default board. Stories holds the user stories. Build and Review & Publish take the app from code to release. Decisions & Questions, Risks & Dependencies and Mockups hold the rest."
+    },
+    {
+      "id": "charter",
+      "section": "boards",
+      "target": "project-tab-boards",
+      "task": "Write the charter",
+      "title": "Write the charter",
+      "body": "Start here. Write one page in CHARTER.md: problem, customer, value, scope, objectives and owner."
+    },
+    {
+      "id": "spec",
+      "section": "boards",
+      "target": "project-tab-boards",
+      "task": "Spec: ${projectName}",
+      "title": "The app spec",
+      "body": "Write the app requirements in Documents, in Specs/PRD.md. Add requirements and objectives on Specs & Releases."
+    },
+    {
+      "id": "stories",
+      "section": "boards",
+      "target": "project-tab-boards",
+      "title": "Stories",
+      "body": "Add each user story on the Stories board. Link it to its spec with implements. A story is not a subtask of the spec."
+    },
+    {
+      "id": "catalog",
+      "section": "boards",
+      "target": "project-tab-boards",
+      "task": "When you are ready to build: link ${projectName} to its catalog product",
+      "title": "The catalog product",
+      "body": "Link this project to its catalog product when you are ready to build. A new idea does not wait for it."
+    },
+    {
+      "id": "build",
+      "section": "boards",
+      "target": "project-tab-boards",
+      "task": "Create the app in your fork of zerobias-org/app",
+      "title": "Build",
+      "body": "The Build board has the build tasks. Make the app in your fork, then build it, make the nav and add the three required icons."
+    },
+    {
+      "id": "publish",
+      "section": "boards",
+      "target": "project-tab-boards",
+      "task": "Publish for review",
+      "title": "Review & Publish",
+      "body": "Link the app to its frameworks, segments and standards. Then open the PRs for review. ZeroBias gives the QA green light and releases the app."
+    },
+    {
+      "id": "documents",
+      "section": "documents",
+      "target": "project-tab-documents",
+      "title": "Documents",
+      "body": "Specs has the PRD, vision and personas. App definition holds the app files. Catalog/CATALOG-LINKS.md says how to make the catalog links. OPERATING.md tells your AI agent how to work in this project."
+    },
+    {
+      "id": "notes",
+      "section": "notes",
+      "target": "project-tab-notes",
+      "title": "Notes",
+      "body": "Notes has three notebooks: Status updates, Meeting notes and Items."
+    },
+    {
+      "id": "releases",
+      "title": "Releases",
+      "body": "For each release, create a Product release project under this project."
+    },
+    {
+      "id": "actions",
+      "target": "project-actions",
+      "title": "Show the tutorial again",
+      "body": "The Actions menu shows this tutorial again, or starts it from the first card."
+    }
+  ]
+}
