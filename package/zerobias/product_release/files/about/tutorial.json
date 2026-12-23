@@ -1,0 +1,61 @@
+{
+  "format": 1,
+  "id": "product-release",
+  "steps": [
+    {
+      "id": "welcome",
+      "title": "Welcome to ${projectName}",
+      "body": "This project runs on the Product release template. This short tutorial shows you where everything is. Close it at any time, and open it again from the Actions menu."
+    },
+    {
+      "id": "boards",
+      "section": "boards",
+      "target": "project-tab-boards",
+      "title": "Three boards",
+      "body": "Release is the default board. It holds the release, its stories and its tasks. Launch holds the launch work. Decisions & Questions holds open questions and decisions."
+    },
+    {
+      "id": "release-task",
+      "section": "boards",
+      "target": "project-tab-boards",
+      "task": "Release: ${projectName}",
+      "title": "The release task",
+      "body": "This task is the release. Each story in the release is a subtask of it. The release notes go in this task, and nowhere else."
+    },
+    {
+      "id": "scope-task",
+      "section": "boards",
+      "target": "project-tab-boards",
+      "task": "Freeze the release scope",
+      "title": "Freeze the scope",
+      "body": "Agree which stories are in the release. Move the rest back to the product project."
+    },
+    {
+      "id": "documents",
+      "section": "documents",
+      "target": "project-tab-documents",
+      "title": "Documents",
+      "body": "Documents has the folders Test Results, Launch and Archive. The product's specs stay in the product project."
+    },
+    {
+      "id": "about-template",
+      "section": "documents",
+      "target": "project-tab-documents",
+      "title": "About this template",
+      "body": "The folder About this template has a README about this template, and this tutorial. OPERATING.md in the Documents root tells your AI agent how to work in this project."
+    },
+    {
+      "id": "notes",
+      "section": "notes",
+      "target": "project-tab-notes",
+      "title": "Notes",
+      "body": "Notes has two notebooks: Release meetings and Status updates."
+    },
+    {
+      "id": "actions",
+      "target": "project-actions",
+      "title": "Show the tutorial again",
+      "body": "The Actions menu shows this tutorial again, or starts it from the first card."
+    }
+  ]
+}

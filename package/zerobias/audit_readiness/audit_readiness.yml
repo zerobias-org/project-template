@@ -29,24 +29,27 @@ notes:
     - name: Auditor meetings
     - name: Walkthrough notes
 documents:
-  folders: [Scope, Policies, Evidence, Auditor Requests, Reports, Archive, Skills]
+  folders: [Scope, Policies, Evidence, Auditor Requests, Reports, Archive, Skills, About this template]
   files:
     - name: OPERATING.md
       path: files/OPERATING.md
-    - folder: Scope
-      name: scope.md
-      path: files/scope.md
     - folder: Scope
       name: audit-calendar.md
       path: files/audit-calendar.md
     - folder: Skills
       name: audit-readiness-SKILL.md
       path: files/skills/audit-readiness/SKILL.md
+    - folder: About this template
+      name: README.md
+      path: files/about/README.md
+    - folder: About this template
+      name: tutorial.json
+      path: files/about/tutorial.json
 tasks:
   - board: decisions
     name: Confirm the audit scope and period
     activity: pmDecision
-    description: Decide the framework, the systems in scope and the audit period. Record them in Documents/Scope/scope.md.
+    description: Put this project in the boundary that the audit covers. Check that the boundary has the framework standard baseline and that its in-scope elements are right. Record the report type and the audit period in this task.
   - board: decisions
     name: Choose the audit firm
     activity: pmDecision

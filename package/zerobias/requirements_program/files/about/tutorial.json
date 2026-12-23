@@ -1,0 +1,61 @@
+{
+  "format": 1,
+  "id": "requirements-program",
+  "steps": [
+    {
+      "id": "welcome",
+      "title": "Welcome to ${projectName}",
+      "body": "This project runs on the Requirements program template. This short tutorial shows you where everything is. Close it at any time, and open it again from the Actions menu."
+    },
+    {
+      "id": "boards",
+      "section": "boards",
+      "target": "project-tab-boards",
+      "title": "Three boards",
+      "body": "Requirements is the default board. It holds the requirements. Decisions & Questions holds the charter, exceptions and research. Conformance holds one task for each project that the program measures."
+    },
+    {
+      "id": "charter-task",
+      "section": "boards",
+      "target": "project-tab-boards",
+      "task": "Charter: ${projectName}",
+      "title": "Start with the charter",
+      "body": "Decide the area that this program covers, who owns its requirements, and which projects it measures."
+    },
+    {
+      "id": "baseline-task",
+      "section": "boards",
+      "target": "project-tab-boards",
+      "task": "Requirements baseline: ${projectName}",
+      "title": "The requirements",
+      "body": "Write the first set of requirements. Each requirement is a subtask of this task, with an id that never changes."
+    },
+    {
+      "id": "documents",
+      "section": "documents",
+      "target": "project-tab-documents",
+      "title": "Documents",
+      "body": "Documents has the folders Requirements, Guidance, Conformance Reports, Exceptions and Archive. Conformance Reports has a template for each report."
+    },
+    {
+      "id": "about-template",
+      "section": "documents",
+      "target": "project-tab-documents",
+      "title": "About this template",
+      "body": "The folder About this template has a README about this template, and this tutorial. OPERATING.md in the Documents root tells your AI agent how to work in this project."
+    },
+    {
+      "id": "notes",
+      "section": "notes",
+      "target": "project-tab-notes",
+      "title": "Notes",
+      "body": "Notes has two notebooks: Program meetings and Status updates."
+    },
+    {
+      "id": "actions",
+      "target": "project-actions",
+      "title": "Show the tutorial again",
+      "body": "The Actions menu shows this tutorial again, or starts it from the first card."
+    }
+  ]
+}

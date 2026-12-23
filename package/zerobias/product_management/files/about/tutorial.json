@@ -1,0 +1,53 @@
+{
+  "format": 1,
+  "id": "product-management",
+  "steps": [
+    {
+      "id": "welcome",
+      "title": "Welcome to ${projectName}",
+      "body": "This project runs on the Product Management template. This short tutorial shows you where everything is. Close it at any time, and open it again from the Actions menu."
+    },
+    {
+      "id": "boards",
+      "section": "boards",
+      "target": "project-tab-boards",
+      "title": "Four boards",
+      "body": "Specs & Stories is the default board. It holds specs, stories and releases. Decisions & Questions, Mockups, and Risks & Dependencies hold the rest of the work."
+    },
+    {
+      "id": "spec-task",
+      "section": "boards",
+      "target": "project-tab-boards",
+      "task": "Spec: ${projectName}",
+      "title": "Your first task",
+      "body": "The template made one task for you: the product spec. Write the spec in Documents, in Specs/PRD.md. Add each feature spec as a subtask of this task."
+    },
+    {
+      "id": "documents",
+      "section": "documents",
+      "target": "project-tab-documents",
+      "title": "Documents",
+      "body": "Documents has a folder for each kind of work: Specs, Research, Mockups, Reviews, Diagrams, Meetings and Archive. The Specs folder has a starter PRD, vision and personas."
+    },
+    {
+      "id": "about-template",
+      "section": "documents",
+      "target": "project-tab-documents",
+      "title": "About this template",
+      "body": "The folder About this template has a README about this template, and this tutorial. OPERATING.md in the Documents root tells your AI agent how to work in this project."
+    },
+    {
+      "id": "notes",
+      "section": "notes",
+      "target": "project-tab-notes",
+      "title": "Notes",
+      "body": "Notes has three notebooks: Status updates, Meeting notes and Items."
+    },
+    {
+      "id": "actions",
+      "target": "project-actions",
+      "title": "Show the tutorial again",
+      "body": "The Actions menu shows this tutorial again, or starts it from the first card."
+    }
+  ]
+}
