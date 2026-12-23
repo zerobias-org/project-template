@@ -1,0 +1,61 @@
+{
+  "format": 1,
+  "id": "spec-kit",
+  "steps": [
+    {
+      "id": "welcome",
+      "title": "Welcome to ${projectName}",
+      "body": "This project runs on the Spec Kit template. This short tutorial shows you where everything is. Close it at any time, and open it again from the Actions menu."
+    },
+    {
+      "id": "boards",
+      "section": "boards",
+      "target": "project-tab-boards",
+      "title": "Four boards",
+      "body": "Specs is the default board. It holds the feature specs and stories. Constitution, Plans and Tasks hold the rest of the work, in the order of the Spec Kit steps."
+    },
+    {
+      "id": "constitution-task",
+      "section": "boards",
+      "target": "project-tab-boards",
+      "task": "Constitution: ${projectName}",
+      "title": "Start with the constitution",
+      "body": "Write the principles and governance of the project in Constitution/constitution.md. Replace every [PLACEHOLDER] in it."
+    },
+    {
+      "id": "spec-task",
+      "section": "boards",
+      "target": "project-tab-boards",
+      "task": "Spec: first feature",
+      "title": "Your first feature",
+      "body": "Specify the first feature in Specs/001-<feature>/spec.md, from the spec template. Say what and why, not how. Then clarify, plan and make tasks."
+    },
+    {
+      "id": "documents",
+      "section": "documents",
+      "target": "project-tab-documents",
+      "title": "Documents",
+      "body": "Documents has the folders Constitution, Specs, Templates and Archive. Specs has one folder for each feature. Templates has the Spec Kit templates."
+    },
+    {
+      "id": "about-template",
+      "section": "documents",
+      "target": "project-tab-documents",
+      "title": "About this template",
+      "body": "The folder About this template has a README about this template, and this tutorial. OPERATING.md in the Documents root tells your AI agent how to work in this project."
+    },
+    {
+      "id": "notes",
+      "section": "notes",
+      "target": "project-tab-notes",
+      "title": "Notes",
+      "body": "Notes has three notebooks: Clarifications, Meeting notes and Status updates."
+    },
+    {
+      "id": "actions",
+      "target": "project-actions",
+      "title": "Show the tutorial again",
+      "body": "The Actions menu shows this tutorial again, or starts it from the first card."
+    }
+  ]
+}

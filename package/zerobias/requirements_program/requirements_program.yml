@@ -25,7 +25,7 @@ notes:
     - name: Program meetings
     - name: Status updates
 documents:
-  folders: [Requirements, Guidance, Conformance Reports, Exceptions, Archive, Skills]
+  folders: [Requirements, Guidance, Conformance Reports, Exceptions, Archive, Skills, About this template]
   files:
     - name: OPERATING.md
       path: files/OPERATING.md
@@ -38,6 +38,12 @@ documents:
     - folder: Skills
       name: requirements-program-SKILL.md
       path: files/skills/requirements-program/SKILL.md
+    - folder: About this template
+      name: README.md
+      path: files/about/README.md
+    - folder: About this template
+      name: tutorial.json
+      path: files/about/tutorial.json
 tasks:
   - board: decisions
     name: 'Charter: ${projectName}'

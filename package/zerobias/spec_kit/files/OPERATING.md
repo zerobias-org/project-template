@@ -24,7 +24,8 @@ Spec Kit has one constitution per project. Then each feature goes through the sa
 | Release | Tasks | `pmRelease` | |
 
 - **Notes notebooks:** Clarifications, Meeting notes, Status updates.
-- **Documents folders:** Constitution, Specs (one folder per feature, for example `001-photo-albums`), Templates, Archive, Skills. This file is in the Documents root.
+- **Documents folders:** Constitution, Specs (one folder per feature, for example `001-photo-albums`), Templates, Archive, Skills, About this template. This file is in the Documents root.
+- **About this template:** `README.md` tells people what the template made and where to start. `tutorial.json` is the tutorial that the project page shows. Do not edit or delete them unless the user asks.
 - **Templates:** the five Spec Kit templates (`spec-template.md`, `plan-template.md`, `tasks-template.md`, `checklist-template.md`, `constitution-template.md`) and their license, `LICENSE-spec-kit.txt` (MIT, GitHub, Inc.).
 - **Starter tasks:** `Constitution: ${projectName}` on Constitution, and `Spec: first feature` on Specs.
 

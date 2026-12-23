@@ -1,0 +1,70 @@
+{
+  "format": 1,
+  "id": "product-suite",
+  "steps": [
+    {
+      "id": "welcome",
+      "title": "Welcome to ${projectName}",
+      "body": "This project is one suite of apps. App Product projects sit under it. This short tutorial shows you where everything is. Close it at any time, and open it again from the Actions menu."
+    },
+    {
+      "id": "boards",
+      "section": "boards",
+      "target": "project-tab-boards",
+      "title": "Three boards",
+      "body": "Suite Roadmap is the default board. It holds objectives, specs and releases. Decisions & Questions and Risks & Dependencies hold the rest."
+    },
+    {
+      "id": "charter",
+      "section": "boards",
+      "target": "project-tab-boards",
+      "task": "Write the charter",
+      "title": "Write the charter",
+      "body": "Start here. Write one page in CHARTER.md: problem, customer, value, scope, objectives and owner."
+    },
+    {
+      "id": "spec",
+      "section": "boards",
+      "target": "project-tab-boards",
+      "task": "Spec: ${projectName}",
+      "title": "The suite spec",
+      "body": "Write the suite spec in Documents, in Specs/SUITE.md."
+    },
+    {
+      "id": "catalog",
+      "section": "boards",
+      "target": "project-tab-boards",
+      "task": "Link ${projectName} to its catalog suite",
+      "title": "The catalog suite",
+      "body": "Link this project to its catalog suite when the suite is in the Catalog. It is optional. Some functions need it."
+    },
+    {
+      "id": "apps",
+      "section": "boards",
+      "target": "project-tab-boards",
+      "task": "Add the first App Product under ${projectName}",
+      "title": "Add apps",
+      "body": "Create an App Product project under this suite for each app."
+    },
+    {
+      "id": "documents",
+      "section": "documents",
+      "target": "project-tab-documents",
+      "title": "Documents",
+      "body": "Specs has the suite spec. The folder About this template has a README and this tutorial. OPERATING.md tells your AI agent how to work in this project."
+    },
+    {
+      "id": "notes",
+      "section": "notes",
+      "target": "project-tab-notes",
+      "title": "Notes",
+      "body": "Notes has two notebooks: Status updates and Meeting notes."
+    },
+    {
+      "id": "actions",
+      "target": "project-actions",
+      "title": "Show the tutorial again",
+      "body": "The Actions menu shows this tutorial again, or starts it from the first card."
+    }
+  ]
+}

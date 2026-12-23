@@ -10,8 +10,8 @@ A project made from it is a `program` with an `evergreen` lifecycle, so it shows
 |---|---|
 | Boards | **Requirements** (the default board): `pmSpec`, `pmQuestion`, `task`. **Decisions & Questions**: `pmQuestion`, `pmDecision`, `pmResearch`, `task`. **Conformance**: `task`, `pmQuestion`. |
 | Notes | The notebooks Program meetings and Status updates |
-| Documents | The folders Requirements, Guidance, Conformance Reports, Exceptions, Archive and Skills |
-| Starter files | `OPERATING.md` in the Documents root; `Requirements/requirements.md`; `Conformance Reports/conformance-report-template.md`; `Skills/requirements-program-SKILL.md` (the `requirements-program` skill) |
+| Documents | The folders Requirements, Guidance, Conformance Reports, Exceptions, Archive, Skills and About this template |
+| Starter files | `OPERATING.md` in the Documents root; `Requirements/requirements.md`; `Conformance Reports/conformance-report-template.md`; `Skills/requirements-program-SKILL.md` (the `requirements-program` skill); in About this template: `README.md` (for people: what the template made and where to start) and `tutorial.json` (the tutorial the project page shows) |
 | Starter tasks | `Charter: <project name>`; `Requirements baseline: <project name>`; `Choose the first projects to measure` |
 
 Each requirement has an id, such as `REQ-001`, that never changes. A conformance task per measured project records whether the project meets each requirement. An exception is a `pmDecision` with an end date.

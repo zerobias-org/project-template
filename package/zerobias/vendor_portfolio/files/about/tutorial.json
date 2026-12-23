@@ -1,0 +1,94 @@
+{
+  "format": 1,
+  "id": "vendor-portfolio",
+  "steps": [
+    {
+      "id": "welcome",
+      "title": "Welcome to ${projectName}",
+      "body": "This is your vendor portfolio. It gets your vendor ready to build apps on ZeroBias. This short tutorial walks you through the Preflight board. Close it at any time, and open it again from the Actions menu."
+    },
+    {
+      "id": "preflight",
+      "section": "boards",
+      "target": "project-tab-boards",
+      "title": "The Preflight board",
+      "body": "Preflight is the default board. It has five steps. Do them in order, from the top. When all five are done, you can create apps."
+    },
+    {
+      "id": "training",
+      "section": "boards",
+      "target": "project-tab-boards",
+      "task": "Complete the app developer training",
+      "title": "Step 1: the training",
+      "body": "A short course on app kinds, navigation, the component library and publishing. Keep your notes in the Training folder."
+    },
+    {
+      "id": "fork",
+      "section": "boards",
+      "target": "project-tab-boards",
+      "task": "Start your app repo: fork zerobias-org/app",
+      "title": "Step 2: your app repo",
+      "body": "Fork zerobias-org/app once. You make each new app inside the fork."
+    },
+    {
+      "id": "vendor",
+      "section": "boards",
+      "target": "project-tab-boards",
+      "task": "Create or claim your vendor",
+      "title": "Step 3: your vendor",
+      "body": "Make a new vendor package in your fork of zerobias-org/vendor, or claim your vendor from its Catalog page. Record it in Vendor/VENDOR.md."
+    },
+    {
+      "id": "published",
+      "section": "boards",
+      "target": "project-tab-boards",
+      "task": "Wait for ZeroBias: your vendor is published",
+      "title": "Step 4: wait for ZeroBias",
+      "body": "ZeroBias merges and loads your vendor, or approves your claim. ZeroBias closes this step. You do not."
+    },
+    {
+      "id": "review",
+      "section": "boards",
+      "target": "project-tab-boards",
+      "task": "Wait for ZeroBias: vendor review",
+      "title": "Step 5: wait for ZeroBias",
+      "body": "ZeroBias reviews your vendor and closes this step with the result."
+    },
+    {
+      "id": "charter",
+      "section": "boards",
+      "target": "project-tab-boards",
+      "task": "Write the charter",
+      "title": "Write the charter",
+      "body": "Write one page in CHARTER.md: problem, customer, value, scope, objectives and owner."
+    },
+    {
+      "id": "apps",
+      "section": "boards",
+      "target": "project-tab-boards",
+      "task": "Plan the first app for ${projectName}",
+      "title": "Your first app",
+      "body": "Apps & Roadmap holds the plans for your apps. When Preflight is done, create a Product Suite or App Product project under this one."
+    },
+    {
+      "id": "documents",
+      "section": "documents",
+      "target": "project-tab-documents",
+      "title": "Documents",
+      "body": "The Vendor folder has VENDOR.md, the record of your vendor and your repo forks. The folder About this template has a README and this tutorial. OPERATING.md tells your AI agent how to work in this project."
+    },
+    {
+      "id": "notes",
+      "section": "notes",
+      "target": "project-tab-notes",
+      "title": "Notes",
+      "body": "Notes has two notebooks: Status updates and Meeting notes."
+    },
+    {
+      "id": "actions",
+      "target": "project-actions",
+      "title": "Show the tutorial again",
+      "body": "The Actions menu shows this tutorial again, or starts it from the first card."
+    }
+  ]
+}
