@@ -8,13 +8,13 @@ A project made from it is a `phase` with a `fixed-term` lifecycle. Create it und
 
 | Part | What you get |
 |---|---|
-| Boards | **Release** (the default board): `pmRelease`, `pmStory`, `task`. **Launch**: `task`. **Decisions & Questions**: `pmQuestion`, `pmDecision`, `task`. |
+| Boards | **Release** (the default board): `pmRelease`, `task`. **Launch**: `task`. **Decisions & Questions**: `pmQuestion`, `pmDecision`, `task`. |
 | Notes | The notebooks Release meetings and Status updates |
 | Documents | The folders Test Results, Launch, Archive, Skills and About this template |
 | Starter files | `OPERATING.md` in the Documents root; `Skills/product-release-SKILL.md` (the `product-release` skill); in About this template: `README.md` (for people: what the template made and where to start) and `tutorial.json` (the tutorial the project page shows) |
 | Starter tasks | `Release: <project name>`; `Freeze the release scope`; `Write the release notes`; `Launch review` |
 
-The product's specs and backlog stay in the product's project. The release project holds only the work of this release. The release notes are in the `Release: <project name>` task, the one source for them. They follow the [Keep a Changelog](https://keepachangelog.com/) headings.
+The product's specs, backlog and stories stay in the product's project. A story in the release links to the release task with `contributes_to`. The release project holds only the work of this release. The release notes are in the `Release: <project name>` task, the one source for them. They follow the [Keep a Changelog](https://keepachangelog.com/) headings.
 
 You can change the boards, notebooks and folders after the project exists. The project type and lifecycle never
 change.
@@ -27,7 +27,7 @@ copy `Documents/Skills/product-release-SKILL.md` to `.claude/skills/product-rele
 
 ## Requirements
 
-The boards use the activities `pmDecision`, `pmQuestion`, `pmRelease`, `pmStory`, `task`. The Product Management activities and `task`
+The boards use the activities `pmDecision`, `pmQuestion`, `pmRelease`, `task`. The Product Management activities and `task`
 are on every environment.
 
 A `phase` project needs a parent: create it under a `product_management` or a `coordination_program` project.

@@ -14,7 +14,7 @@ This file is for the AI agent that helps you run this project. Give it this file
 | Work | Board | Activity | Document |
 |---|---|---|---|
 | The release itself | Release (the default board) | `pmRelease` | |
-| A story in the release | Release | `pmStory`, a subtask of the release task | |
+| A story in the release | in the product project | `pmStory`, linked to the release task with `contributes_to` | |
 | Build, test and fix work | Release | `task` | `Test Results/` |
 | Launch work | Launch | `task` | `Launch/` |
 | Questions and decisions | Decisions & Questions | `pmQuestion`, `pmDecision` | |
