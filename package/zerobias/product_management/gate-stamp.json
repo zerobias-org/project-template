@@ -1,7 +1,7 @@
 {
   "version": "1.0.1-uat.0",
   "branch": "feat/template-dev-activities",
-  "sourceHash": "95d72084b30bd1a9e74f41e4eda3d7e2d78a795da7d70a1c2d6c29c30a41d3a7",
+  "sourceHash": "dbf25ec531d1dc564febca1a9da762dc9105415f7540a3ac810fec923e52d56d",
   "testHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "tasks": {
     "validate": "passed",

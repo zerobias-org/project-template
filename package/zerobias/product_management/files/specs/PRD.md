@@ -36,11 +36,7 @@ The requirements are the PM Requirement (`pmRequirement`), `pmStory` and feature
 
 ## Success measures
 
-| Measure | Today | Target | How we measure it |
-|---|---|---|---|
-| <measure> | <baseline> | <target> | <data source> |
-
-When PM Objective (`pmObjective`) tasks are on the boards, these measures move to them.
+The success measures are the PM Objective (`pmObjective`) tasks on Specs & Stories. Each one has its target. Do not list them here.
 
 ## Phases
 

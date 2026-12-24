@@ -33,12 +33,12 @@ The project starts with these documents:
 
 | File | Use |
 |---|---|
-| `Specs/PRD.md` | The product requirements for the starter spec task: problem, users, scope and non-scope, requirements, success measures, phases, open questions |
+| `Specs/PRD.md` | The product requirements for the starter spec task: problem, users, scope and non-scope, requirements, phases, open questions |
 | `Specs/VISION.md` | Who the product is for, the problem, why us, and what it is not |
 | `Specs/PERSONAS.md` | One section for each persona |
 | `Research/COMPETITIVE.md` | The overview of competitors and alternatives |
 
-The tasks hold the data, not the documents. `PRD.md` lists no tasks: the requirements are the `pmRequirement`, `pmStory` and feature `pmSpec` tasks on Specs & Stories, the phases are the `pmRelease` tasks, and the open questions are the `pmQuestion` tasks on Decisions & Questions. The research behind `PERSONAS.md` and `COMPETITIVE.md` is the `pmResearch` tasks on Decisions & Questions. No document lists tasks. Do not copy task text into a document.
+The tasks hold the data, not the documents. `PRD.md` lists no tasks: the requirements are the `pmRequirement`, `pmStory` and feature `pmSpec` tasks on Specs & Stories, the success measures are the `pmObjective` tasks, the phases are the `pmRelease` tasks, and the open questions are the `pmQuestion` tasks on Decisions & Questions. The research behind `PERSONAS.md` and `COMPETITIVE.md` is the `pmResearch` tasks on Decisions & Questions. No document lists tasks. Do not copy task text into a document.
 
 A release can also be its own `phase` project under this product, with a fixed term. Other products can sit under this product as sub-projects.
 
