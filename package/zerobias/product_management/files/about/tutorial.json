@@ -12,7 +12,7 @@
       "section": "boards",
       "target": "project-tab-boards",
       "title": "Four boards",
-      "body": "Specs & Stories is the default board. It holds specs, stories and releases. Decisions & Questions, Mockups, and Risks & Dependencies hold the rest of the work."
+      "body": "Specs & Stories is the default board. It holds specs, stories, releases, objectives and requirements. Decisions & Questions holds questions, decisions, research and feedback. Mockups holds mockups, design assets and UX copy. Risks & Dependencies holds risks."
     },
     {
       "id": "spec-task",

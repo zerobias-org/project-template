@@ -12,7 +12,7 @@ This file is for the AI agent that helps you run this project. Give it this file
 ## What the project has
 
 - **Boards:** Preflight (the default board), Apps & Roadmap, Decisions & Questions.
-- **Activities:** Preflight allows `task`. Apps & Roadmap allows `pmObjective`, `pmSpec` and `task`. Decisions & Questions allows `pmQuestion`, `pmDecision`, `pmResearch` and `task`.
+- **Activities:** Preflight allows `task` and `vendorDev`. Apps & Roadmap allows `pmObjective`, `pmSpec`, `task` and `designAsset`. Decisions & Questions allows `pmQuestion`, `pmDecision`, `pmResearch` and `task`.
 - **Notes notebooks:** Status updates, Meeting notes.
 - **Documents folders:** Vendor, Training, Reviews, Archive, Skills, About this template. This file is in the Documents root.
 - **About this template:** `README.md` tells people what the template made and where to start. `tutorial.json` is the tutorial that the project page shows. Do not edit or delete them unless the user asks.

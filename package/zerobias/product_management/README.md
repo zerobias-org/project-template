@@ -10,7 +10,7 @@ under it, and a release can be a `phase` project under it.
 
 | Part | What you get |
 |---|---|
-| Boards | **Specs & Stories** (the default board): specs, stories, releases and tasks. **Decisions & Questions**: open questions, decisions, research and tasks. **Mockups** and **Risks & Dependencies**: tasks |
+| Boards | **Specs & Stories** (the default board): specs, stories, releases, objectives, requirements and tasks. **Decisions & Questions**: open questions, decisions, research, UX research, customer feedback and tasks. **Mockups**: mockups, design assets, UX copy and tasks. **Risks & Dependencies**: risks and tasks |
 | Notes | The notebooks Status updates, Meeting notes and Items |
 | Documents | The folders Specs, Research, Mockups, Reviews, Diagrams, Meetings, Archive, Skills and About this template |
 | Starter files | `OPERATING.md` in the Documents root. In Specs: `PRD.md` (the product requirements), `VISION.md` and `PERSONAS.md`. In Research: `COMPETITIVE.md`. The `product-management-project` skill as `Skills/product-management-project-SKILL.md`. In About this template: `README.md` (for people: what the template made and where to start) and `tutorial.json` (the tutorial the project page shows) |
@@ -28,5 +28,6 @@ through their statuses, write meeting notes and status updates, and file documen
 
 ## Requirements
 
-The boards use the Product Management activities (`pmSpec`, `pmStory`, `pmRelease`, `pmQuestion`, `pmDecision`,
-`pmResearch`) and `task`, which the platform's workflow content provides on every environment.
+The boards use the Product Management activities (`pmSpec`, `pmStory`, `pmRelease`, `pmObjective`, `pmRequirement`,
+`pmQuestion`, `pmDecision`, `pmResearch`, `pmFeedback`, `pmRisk`), the design activities (`designMockup`, `designAsset`,
+`designCopy`, `designResearch`) and `task`, which the platform's workflow content provides on every environment.

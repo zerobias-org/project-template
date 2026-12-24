@@ -10,11 +10,11 @@ link to its catalog product. The link is optional and can be made at any time.
 
 | Part | What you get |
 |---|---|
-| Boards | **Specs & Releases** (the default board): specs, requirements, objectives and releases. **Stories**: user stories, each linked to its spec with implements. **Build**: build work. **Review & Publish**: catalog links, the review PRs and the wait for ZeroBias. **Decisions & Questions**: open questions, decisions, research and customer feedback. **Risks & Dependencies**: risks. **Mockups**: tasks |
+| Boards | **Specs & Releases** (the default board): specs, requirements, objectives and releases. **Stories**: user stories, each linked to its spec with implements. **Build**: build work and software development tasks. **Review & Publish**: catalog links, product development, design QA, the review PRs and the wait for ZeroBias. **Decisions & Questions**: open questions, decisions, research, UX research and customer feedback. **Risks & Dependencies**: risks. **Mockups**: mockups, design assets such as the app icons, and UX copy |
 | Notes | The notebooks Status updates, Meeting notes, Items |
 | Documents | The folders Specs, Research, Mockups, App definition, Catalog, Reviews, Archive, Skills, About this template |
 | Starter files | `OPERATING.md` and `CHARTER.md` in the Documents root. In Specs: `PRD.md`, `VISION.md` and `PERSONAS.md`. In Research: `COMPETITIVE.md`. In App definition: `README.md`. In Catalog: `CATALOG-LINKS.md`. The `vendor-app-project` skill as `Skills/vendor-app-project-SKILL.md`. In About this template: `README.md` (for people: what the template made and where to start) and `tutorial.json` (the tutorial the project page shows) |
-| Starter tasks | On Specs & Releases: Write the charter, `Spec: <project name>` (written in `Specs/PRD.md`), and the link to the catalog product for when you are ready to build. On Build: Create the app in your fork of zerobias-org/app, Build, make the nav, check the icons. On Review & Publish: Link the app to its frameworks, segments and standards, Publish for review, Wait for ZeroBias: QA green light and release. ZeroBias closes the "Wait for ZeroBias" step |
+| Starter tasks | On Specs & Releases: Write the charter, `Spec: <project name>` (written in `Specs/PRD.md`), and the link to the catalog product for when you are ready to build. On Build: Create the app in your fork of zerobias-org/app, Build the app and make its navigation. On Mockups: Make the black, gray, color and white icons. On Review & Publish: Link the app to its frameworks, segments and standards, Publish for review, Wait for ZeroBias: QA green light and release. ZeroBias closes the "Wait for ZeroBias" step |
 
 You can change the boards, notebooks and folders after the project exists. The project type and lifecycle never
 change.
@@ -37,4 +37,4 @@ server. The `vendor-app-project` skill operates all three templates. To use it, 
 
 ## Requirements
 
-The boards use the activities `task`, `pmSpec`, `pmStory`, `pmRequirement`, `pmObjective`, `pmRelease`, `pmQuestion`, `pmDecision`, `pmResearch`, `pmFeedback` and `pmRisk`. The platform's workflow content provides them on every environment.
+The boards use the activities `task`, `pmSpec`, `pmStory`, `pmRequirement`, `pmObjective`, `pmRelease`, `pmQuestion`, `pmDecision`, `pmResearch`, `pmFeedback`, `pmRisk`, `softwareDev`, `productDev`, `designMockup`, `designAsset`, `designCopy`, `designQa` and `designResearch`. The platform's workflow content provides them on every environment.
