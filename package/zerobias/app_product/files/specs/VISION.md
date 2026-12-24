@@ -24,4 +24,4 @@ Project id: `${projectId}`
 
 ## How we know it works
 
-<The one or two outcomes that show the product succeeds. The measures are in PRD.md.>
+<The one or two outcomes that show the product succeeds. The measures are the PM Objective tasks on Specs & Releases.>

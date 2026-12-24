@@ -13,16 +13,16 @@ boards:
   - key: specs
     name: Specs & Stories
     isDefault: true
-    activities: [pmSpec, pmStory, pmRelease, task]
+    activities: [pmSpec, pmStory, pmRelease, task, pmObjective, pmRequirement]
   - key: decisions
     name: Decisions & Questions
-    activities: [pmQuestion, pmDecision, pmResearch, task]
+    activities: [pmQuestion, pmDecision, pmResearch, task, designResearch, pmFeedback]
   - key: mockups
     name: Mockups
-    activities: [task]
+    activities: [task, designMockup, designAsset, designCopy]
   - key: risks
     name: Risks & Dependencies
-    activities: [task]
+    activities: [task, pmRisk]
 notes:
   notebooks:
     - name: Status updates

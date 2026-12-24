@@ -6,7 +6,7 @@ ${projectName} was made from the **Vendor Portfolio** template. This page says w
 
 | Part | What is there |
 |---|---|
-| Boards | **Preflight** (the default board): the steps that make the vendor ready to build apps. **Apps & Roadmap**: objectives, specs and tasks for the apps. **Decisions & Questions**: open questions, decisions, research and tasks |
+| Boards | **Preflight** (the default board): the steps that make the vendor ready to build apps, and vendor development tasks. **Apps & Roadmap**: objectives, specs, design assets and tasks for the apps. **Decisions & Questions**: open questions, decisions, research and tasks |
 | Notes | Two notebooks: Status updates and Meeting notes |
 | Documents | The folders Vendor, Training, Reviews, Archive, Skills and About this template |
 | Starter documents | In the Documents root: `CHARTER.md`. In Vendor: `VENDOR.md` |

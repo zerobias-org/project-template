@@ -51,7 +51,7 @@
       "target": "project-tab-boards",
       "task": "Create the app in your fork of zerobias-org/app",
       "title": "Build",
-      "body": "The Build board has the build tasks. Make the app in your fork, then build it, make the nav and add the three required icons."
+      "body": "The Build board has the build tasks. Make the app in your fork, then build it and make its navigation. The black, gray, color and white icons are a task on Mockups. The loader rejects an app whose navigation file does not name all four."
     },
     {
       "id": "publish",

@@ -1,7 +1,7 @@
 {
   "version": "1.0.0-uat.0",
-  "branch": "feat/vendor-app-templates",
-  "sourceHash": "4320dd1c3d2e1751b9bbafd211ed978644dc23552b533adcb67d9292e6b8e859",
+  "branch": "feat/template-dev-activities",
+  "sourceHash": "f173ba1afc906b1793eae0c6609d4dc1331d6ee164afffa40357048f61e7c549",
   "testHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "tasks": {
     "validate": "passed",

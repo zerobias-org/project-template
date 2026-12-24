@@ -13,10 +13,10 @@ boards:
   - key: preflight
     name: Preflight
     isDefault: true
-    activities: [task]
+    activities: [task, vendorDev]
   - key: apps
     name: Apps & Roadmap
-    activities: [pmObjective, pmSpec, task]
+    activities: [pmObjective, pmSpec, task, designAsset]
   - key: decisions
     name: Decisions & Questions
     activities: [pmQuestion, pmDecision, pmResearch, task]
@@ -51,7 +51,7 @@ tasks:
   - board: preflight
     name: 'Start your app repo: fork zerobias-org/app'
     activity: task
-    description: Fork zerobias-org/app once. Each new app is made inside the fork, under the folder of your vendor. Read CREATING_AN_APP.md and AGENTS.md in the repo.
+    description: 'Fork zerobias-org/app once. Each new app is made inside the fork, in the folder package/<org-slug>/<app-name>. The org slug is the folder of your vendor. Read AGENTS.md in the repo.'
   - board: preflight
     name: Create or claim your vendor
     activity: task

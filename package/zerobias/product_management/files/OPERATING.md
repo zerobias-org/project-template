@@ -12,7 +12,7 @@ This file is for the AI agent that helps you run this project. Give it this file
 ## What the project has
 
 - **Boards:** Specs & Stories (the default board), Decisions & Questions, Mockups, Risks & Dependencies.
-- **Activities:** Specs & Stories allows `pmSpec`, `pmStory`, `pmRelease` and `task`. Decisions & Questions allows `pmQuestion`, `pmDecision`, `pmResearch` and `task`. Mockups and Risks & Dependencies allow `task`.
+- **Activities:** Specs & Stories allows `pmSpec`, `pmStory`, `pmRelease`, `task`, `pmObjective` and `pmRequirement`. Decisions & Questions allows `pmQuestion`, `pmDecision`, `pmResearch`, `task`, `designResearch` and `pmFeedback`. Mockups allows `task`, `designMockup`, `designAsset` and `designCopy`. Risks & Dependencies allows `task` and `pmRisk`.
 - **Notes notebooks:** Status updates, Meeting notes, Items.
 - **Documents folders:** Specs, Research, Mockups, Reviews, Diagrams, Meetings, Archive, Skills, About this template. This file is in the Documents root.
 - **About this template:** `README.md` tells people what the template made and where to start. `tutorial.json` is the tutorial that the project page shows. Do not edit or delete them unless the user asks.
