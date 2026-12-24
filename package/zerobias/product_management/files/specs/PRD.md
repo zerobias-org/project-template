@@ -32,7 +32,7 @@ The product spec task `Spec: ${projectName}` on the Specs & Stories board points
 
 ## Requirements
 
-The requirements are the `pmStory` and feature `pmSpec` tasks under the spec task `Spec: ${projectName}` on Specs & Stories. Do not list them here.
+The requirements are the PM Requirement (`pmRequirement`), `pmStory` and feature `pmSpec` tasks on Specs & Stories. Do not list them here.
 
 ## Success measures
 

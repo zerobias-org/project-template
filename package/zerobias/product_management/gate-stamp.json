@@ -1,7 +1,7 @@
 {
-  "version": "1.0.1",
-  "branch": "feat/pm-tutorial-walkthrough",
-  "sourceHash": "e99a4d169018175b00ab14ebb147c91b2a70e342dda697b51c94bbb67107c9ac",
+  "version": "1.0.1-uat.0",
+  "branch": "feat/template-dev-activities",
+  "sourceHash": "95d72084b30bd1a9e74f41e4eda3d7e2d78a795da7d70a1c2d6c29c30a41d3a7",
   "testHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "tasks": {
     "validate": "passed",

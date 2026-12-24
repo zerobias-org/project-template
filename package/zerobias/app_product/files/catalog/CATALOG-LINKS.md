@@ -8,7 +8,7 @@ The app is the catalog product. Link this project to its catalog product when yo
 
 1. Use the product that is in the Catalog, or add a product package to your fork of zerobias-org/product.
 2. In the product package, set the vendor and, if there is one, the suite.
-3. Open a PR into the `dev` branch. ZeroBias merges it and loads it.
+3. Open a PR into the `main` branch of zerobias-org/product. ZeroBias merges it and loads it.
 4. Make the link from this project to the product in the platform.
 
 ## Frameworks, segments and standards

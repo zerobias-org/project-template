@@ -10,7 +10,7 @@ link to its catalog vendor. The link is optional and can be made at any time.
 
 | Part | What you get |
 |---|---|
-| Boards | **Preflight** (the default board): the steps that make the vendor ready to build apps. **Apps & Roadmap**: objectives, specs and tasks for the apps. **Decisions & Questions**: open questions, decisions, research and tasks |
+| Boards | **Preflight** (the default board): the steps that make the vendor ready to build apps, and vendor development tasks. **Apps & Roadmap**: objectives, specs, design assets and tasks for the apps. **Decisions & Questions**: open questions, decisions, research and tasks |
 | Notes | The notebooks Status updates, Meeting notes |
 | Documents | The folders Vendor, Training, Reviews, Archive, Skills, About this template |
 | Starter files | `OPERATING.md` and `CHARTER.md` in the Documents root. In Vendor: `VENDOR.md`. The `vendor-app-project` skill as `Skills/vendor-app-project-SKILL.md`. In About this template: `README.md` (for people: what the template made and where to start) and `tutorial.json` (the tutorial the project page shows) |
@@ -37,4 +37,4 @@ server. The `vendor-app-project` skill operates all three templates. To use it, 
 
 ## Requirements
 
-The boards use the activities `task`, `pmObjective`, `pmSpec`, `pmQuestion`, `pmDecision` and `pmResearch`. The platform's workflow content provides them on every environment.
+The boards use the activities `task`, `vendorDev`, `pmObjective`, `pmSpec`, `designAsset`, `pmQuestion`, `pmDecision` and `pmResearch`. The platform's workflow content provides them on every environment.
