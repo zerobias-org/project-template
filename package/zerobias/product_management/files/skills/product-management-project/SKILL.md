@@ -20,10 +20,10 @@ Read the live project. People change boards, notebooks and folders after the pro
 
 | Part | Template default | Use |
 |---|---|---|
-| Specs & Stories board (default) | `pmSpec`, `pmStory`, `pmRelease`, `task` | The product spec, feature specs, stories, releases |
-| Decisions & Questions board | `pmQuestion`, `pmDecision`, `pmResearch`, `task` | Open questions, decisions, research |
-| Mockups board | `task` | Mockup work |
-| Risks & Dependencies board | `task` | Risks and dependencies |
+| Specs & Stories board (default) | `pmSpec`, `pmStory`, `pmRelease`, `task`, `pmObjective`, `pmRequirement` | The product spec, feature specs, stories, releases, objectives, requirements |
+| Decisions & Questions board | `pmQuestion`, `pmDecision`, `pmResearch`, `task`, `designResearch`, `pmFeedback` | Open questions, decisions, research, UX research, customer feedback |
+| Mockups board | `task`, `designMockup`, `designAsset`, `designCopy` | Mockups, design assets, UX copy |
+| Risks & Dependencies board | `task`, `pmRisk` | Risks and dependencies |
 | Notes notebooks | Status updates, Meeting notes, Items | Written updates and notes |
 | Documents folders | Specs, Research, Mockups, Reviews, Diagrams, Meetings, Archive, Skills | Files. `Skills` holds this skill as `product-management-project-SKILL.md` |
 
@@ -33,12 +33,12 @@ The project starts with these documents:
 
 | File | Use |
 |---|---|
-| `Specs/PRD.md` | The product requirements for the starter spec task: problem, users, scope and non-scope, requirements, success measures, phases, open questions |
+| `Specs/PRD.md` | The product requirements for the starter spec task: problem, users, scope and non-scope, requirements, phases, open questions |
 | `Specs/VISION.md` | Who the product is for, the problem, why us, and what it is not |
 | `Specs/PERSONAS.md` | One section for each persona |
 | `Research/COMPETITIVE.md` | The overview of competitors and alternatives |
 
-The tasks hold the data, not the documents. `PRD.md` lists no tasks: the requirements are the `pmStory` and feature `pmSpec` tasks under the spec task, the phases are the `pmRelease` tasks, and the open questions are the `pmQuestion` tasks on Decisions & Questions. The research behind `PERSONAS.md` and `COMPETITIVE.md` is the `pmResearch` tasks on Decisions & Questions. No document lists tasks. Do not copy task text into a document.
+The tasks hold the data, not the documents. `PRD.md` lists no tasks: the requirements are the `pmRequirement`, `pmStory` and feature `pmSpec` tasks on Specs & Stories, the success measures are the `pmObjective` tasks, the phases are the `pmRelease` tasks, and the open questions are the `pmQuestion` tasks on Decisions & Questions. The research behind `PERSONAS.md` and `COMPETITIVE.md` is the `pmResearch` tasks on Decisions & Questions. No document lists tasks. Do not copy task text into a document.
 
 A release can also be its own `phase` project under this product, with a fixed term. Other products can sit under this product as sub-projects.
 
@@ -73,11 +73,18 @@ Some status changes need two transitions. If no transition goes to the status, t
 | a spec, a feature spec | Specs & Stories | `pmSpec` (a feature spec is a subtask of the product spec) |
 | a user story | Specs & Stories | `pmStory` |
 | a release | Specs & Stories | `pmRelease` |
+| an objective, a success measure | Specs & Stories | `pmObjective` |
+| a requirement | Specs & Stories | `pmRequirement` |
 | an open question | Decisions & Questions | `pmQuestion` |
 | a decision | Decisions & Questions | `pmDecision` |
 | research | Decisions & Questions | `pmResearch` |
-| a mockup | Mockups | `task` |
-| a risk, a dependency | Risks & Dependencies | `task` |
+| a usability test, an interview or another study of users | Decisions & Questions | `designResearch` |
+| customer feedback | Decisions & Questions | `pmFeedback` |
+| a mockup | Mockups | `designMockup` |
+| an icon, a logo, an image or another visual file that ships | Mockups | `designAsset` |
+| the words in the product: labels, messages, errors, help text | Mockups | `designCopy` |
+| a risk | Risks & Dependencies | `pmRisk` |
+| a dependency | Risks & Dependencies | `task` |
 
 When a question gets an answer, record the decision as a `pmDecision` task. Comment on the question with a link to the decision. Then close the question.
 

@@ -12,7 +12,7 @@ This file is for the AI agent that helps you run this project. Give it this file
 ## What the project has
 
 - **Boards:** Suite Roadmap (the default board), Decisions & Questions, Risks & Dependencies.
-- **Activities:** Suite Roadmap allows `pmObjective`, `pmSpec`, `pmRelease` and `task`. Decisions & Questions allows `pmQuestion`, `pmDecision`, `pmResearch`, `pmFeedback` and `task`. Risks & Dependencies allows `pmRisk` and `task`.
+- **Activities:** Suite Roadmap allows `pmObjective`, `pmSpec`, `pmRelease`, `task` and `suiteDev`. Decisions & Questions allows `pmQuestion`, `pmDecision`, `pmResearch`, `pmFeedback` and `task`. Risks & Dependencies allows `pmRisk` and `task`.
 - **Notes notebooks:** Status updates, Meeting notes.
 - **Documents folders:** Specs, Research, Archive, Skills, About this template. This file is in the Documents root.
 - **About this template:** `README.md` tells people what the template made and where to start. `tutorial.json` is the tutorial that the project page shows. Do not edit or delete them unless the user asks.

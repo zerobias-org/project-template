@@ -10,7 +10,7 @@ link to its catalog suite. The link is optional and can be made at any time.
 
 | Part | What you get |
 |---|---|
-| Boards | **Suite Roadmap** (the default board): objectives, specs, releases and tasks. **Decisions & Questions**: open questions, decisions, research, customer feedback and tasks. **Risks & Dependencies**: risks and tasks |
+| Boards | **Suite Roadmap** (the default board): objectives, specs, releases, suite development tasks and tasks. **Decisions & Questions**: open questions, decisions, research, customer feedback and tasks. **Risks & Dependencies**: risks and tasks |
 | Notes | The notebooks Status updates, Meeting notes |
 | Documents | The folders Specs, Research, Archive, Skills, About this template |
 | Starter files | `OPERATING.md` and `CHARTER.md` in the Documents root. In Specs: `SUITE.md`. The `vendor-app-project` skill as `Skills/vendor-app-project-SKILL.md`. In About this template: `README.md` (for people: what the template made and where to start) and `tutorial.json` (the tutorial the project page shows) |
@@ -37,4 +37,4 @@ server. The `vendor-app-project` skill operates all three templates. To use it, 
 
 ## Requirements
 
-The boards use the activities `task`, `pmObjective`, `pmSpec`, `pmRelease`, `pmQuestion`, `pmDecision`, `pmResearch`, `pmFeedback` and `pmRisk`. The platform's workflow content provides them on every environment.
+The boards use the activities `task`, `suiteDev`, `pmObjective`, `pmSpec`, `pmRelease`, `pmQuestion`, `pmDecision`, `pmResearch`, `pmFeedback` and `pmRisk`. The platform's workflow content provides them on every environment.

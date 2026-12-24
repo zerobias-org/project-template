@@ -19,19 +19,19 @@ boards:
     activities: [pmStory]
   - key: build
     name: Build
-    activities: [task]
+    activities: [task, softwareDev]
   - key: publish
     name: Review & Publish
-    activities: [task]
+    activities: [task, productDev, designQa]
   - key: decisions
     name: Decisions & Questions
-    activities: [pmQuestion, pmDecision, pmResearch, pmFeedback, task]
+    activities: [pmQuestion, pmDecision, pmResearch, pmFeedback, task, designResearch]
   - key: risks
     name: Risks & Dependencies
     activities: [pmRisk, task]
   - key: mockups
     name: Mockups
-    activities: [task]
+    activities: [task, designMockup, designAsset, designCopy]
 notes:
   notebooks:
     - name: Status updates
@@ -87,11 +87,15 @@ tasks:
   - board: build
     name: Create the app in your fork of zerobias-org/app
     activity: task
-    description: 'Create the app in your fork, under the folder of your vendor. Follow CREATING_AN_APP.md in the repo. Keep the app definition files in Documents/App definition.'
+    description: 'Create the app in your fork, in the folder package/<org-slug>/<app-name>. The org slug is the folder of your vendor. Follow AGENTS.md in the repo. Keep the app definition files in Documents/App definition.'
   - board: build
-    name: Build, make the nav, check the icons
+    name: Build the app and make its navigation
     activity: task
-    description: 'Build the app, make its navigation, and add the black, gray and color icons. The loader rejects an app without those three icons.'
+    description: 'Build the app in your fork and make its navigation. Use the icons from the Mockups task "Make the black, gray, color and white icons".'
+  - board: mockups
+    name: Make the black, gray, color and white icons
+    activity: designAsset
+    description: 'Make the black, gray, color and white icons for the app. The app navigation file must name all four, or the loader rejects the app. A variant that you do not draw can use the path of one that you do. Put the files in Documents/App definition.'
   - board: publish
     name: Link the app to its frameworks, segments and standards
     activity: task

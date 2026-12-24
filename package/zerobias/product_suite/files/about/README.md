@@ -6,7 +6,7 @@ ${projectName} was made from the **Product Suite** template. This page says what
 
 | Part | What is there |
 |---|---|
-| Boards | **Suite Roadmap** (the default board): objectives, specs, releases and tasks. **Decisions & Questions**: open questions, decisions, research, customer feedback and tasks. **Risks & Dependencies**: risks and tasks |
+| Boards | **Suite Roadmap** (the default board): objectives, specs, releases, suite development tasks and tasks. **Decisions & Questions**: open questions, decisions, research, customer feedback and tasks. **Risks & Dependencies**: risks and tasks |
 | Notes | Two notebooks: Status updates and Meeting notes |
 | Documents | The folders Specs, Research, Archive, Skills and About this template |
 | Starter documents | In the Documents root: `CHARTER.md`. In Specs: `SUITE.md` |
