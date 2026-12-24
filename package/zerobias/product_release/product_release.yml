@@ -13,7 +13,7 @@ boards:
   - key: release
     name: Release
     isDefault: true
-    activities: [pmRelease, pmStory, task]
+    activities: [pmRelease, task]
   - key: launch
     name: Launch
     activities: [task]
@@ -42,11 +42,11 @@ tasks:
   - board: release
     name: 'Release: ${projectName}'
     activity: pmRelease
-    description: The release. Each story in the release is a pmStory subtask.
+    description: 'The release. Each story in the release stays in the product project and links to this task with contributes_to. Do not copy stories here.'
   - board: release
     name: Freeze the release scope
     activity: task
-    description: Agree which stories are in the release. Move the rest back to the product.
+    description: Agree which stories are in the release. Link each one to the release task with contributes_to. Remove the link from a story that leaves the release.
   - board: release
     name: Write the release notes
     activity: task

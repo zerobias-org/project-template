@@ -32,15 +32,11 @@ The product spec task `Spec: ${projectName}` on the Specs & Stories board points
 
 ## Requirements
 
-The requirements are the `pmStory` and feature `pmSpec` tasks under the spec task `Spec: ${projectName}` on Specs & Stories. Do not list them here.
+The requirements are the PM Requirement (`pmRequirement`), `pmStory` and feature `pmSpec` tasks on Specs & Stories. Do not list them here.
 
 ## Success measures
 
-| Measure | Today | Target | How we measure it |
-|---|---|---|---|
-| <measure> | <baseline> | <target> | <data source> |
-
-When PM Objective (`pmObjective`) tasks are on the boards, these measures move to them.
+The success measures are the PM Objective (`pmObjective`) tasks on Specs & Stories. Each one has its target. Do not list them here.
 
 ## Phases
 

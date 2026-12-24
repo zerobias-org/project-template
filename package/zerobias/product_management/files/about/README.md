@@ -6,7 +6,7 @@ ${projectName} was made from the **Product Management project** template. This p
 
 | Part | What is there |
 |---|---|
-| Boards | **Specs & Stories** (the default board): specs, stories and releases. **Decisions & Questions**: open questions, decisions and research. **Mockups** and **Risks & Dependencies**: tasks |
+| Boards | **Specs & Stories** (the default board): specs, stories, releases, objectives and requirements. **Decisions & Questions**: open questions, decisions, research, UX research and customer feedback. **Mockups**: mockups, design assets and UX copy. **Risks & Dependencies**: risks and dependencies |
 | Notes | Three notebooks: Status updates, Meeting notes and Items |
 | Documents | The folders Specs, Research, Mockups, Reviews, Diagrams, Meetings, Archive, Skills and About this template |
 | Starter documents | In Specs: `PRD.md` (the product requirements), `VISION.md` and `PERSONAS.md`. In Research: `COMPETITIVE.md` |

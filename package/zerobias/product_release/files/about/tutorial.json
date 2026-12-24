@@ -12,7 +12,7 @@
       "section": "boards",
       "target": "project-tab-boards",
       "title": "Three boards",
-      "body": "Release is the default board. It holds the release, its stories and its tasks. Launch holds the launch work. Decisions & Questions holds open questions and decisions."
+      "body": "Release is the default board. It holds the release and its tasks. Launch holds the launch work. Decisions & Questions holds open questions and decisions."
     },
     {
       "id": "release-task",
@@ -20,7 +20,7 @@
       "target": "project-tab-boards",
       "task": "Release: ${projectName}",
       "title": "The release task",
-      "body": "This task is the release. Each story in the release is a subtask of it. The release notes go in this task, and nowhere else."
+      "body": "This task is the release. Each story in the release stays in the product project and links to this task. The release notes go in this task, and nowhere else."
     },
     {
       "id": "scope-task",
@@ -28,7 +28,7 @@
       "target": "project-tab-boards",
       "task": "Freeze the release scope",
       "title": "Freeze the scope",
-      "body": "Agree which stories are in the release. Move the rest back to the product project."
+      "body": "Agree which stories are in the release. Link each one to the release task. Remove the link from the rest."
     },
     {
       "id": "documents",
