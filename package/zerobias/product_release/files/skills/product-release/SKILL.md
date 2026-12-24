@@ -20,7 +20,7 @@ Read the live project. People change boards, notebooks and folders after the pro
 
 | Part | Template default | Use |
 |---|---|---|
-| Release board (default) | `pmRelease`, `pmStory`, `task` | The release task, its stories as subtasks, and build and test work |
+| Release board (default) | `pmRelease`, `task` | The release task, and build and test work |
 | Launch board | `task` | Launch work |
 | Decisions & Questions board | `pmQuestion`, `pmDecision`, `task` | Scope questions and decisions |
 | Notes notebooks | Release meetings, Status updates | Meeting notes and status updates |
@@ -30,12 +30,15 @@ Read the live project. People change boards, notebooks and folders after the pro
 
 The release project is a `phase` under the product's project. Read the parent with `platform.Project.get` (`parentId`). The product's specs and backlog stay in the product's project.
 
+A story exists one time only, in the product project: the Stories board of an App Product project, or Specs & Stories of a Product Management project. A story in the release links to the release task with `contributes_to`. Never copy a story into the release project.
+
 ### Scope
 
 1. Read the product project's boards. Ask the user which stories go in the release.
-2. Create a `pmStory` subtask of `Release: <project name>` for each story. Put the product task's code in the description. Do not move or close the product's own tasks.
+2. Link each story to `Release: <project name>` with `contributes_to`. See "Link a story to the release" below. Do not copy, move or close the product's stories.
 3. Record each scope question as a `pmQuestion` and each answer as a `pmDecision` on Decisions & Questions.
-4. When the user agrees the scope, close `Freeze the release scope`. After that, ask the user before you add a story.
+4. When the user agrees the scope, close `Freeze the release scope`. After that, ask the user before you link another story.
+5. To take a story out of the release, delete its `contributes_to` link: `hydra.Resource.deleteResourceLink` with the link `id`.
 
 ### Build and test
 
@@ -44,7 +47,7 @@ The release project is a `phase` under the product's project. Read the parent wi
 
 ### Release notes
 
-1. Read the closed stories of the release.
+1. List the stories of the release (see "List the stories of the release" below). Read the closed ones.
 2. Write the release notes in the `Release: <project name>` task, in its release notes part. That task is the one source of the release notes. Do not write them in a document or in another task.
 3. Use the Keep a Changelog headings: `Added`, `Changed`, `Deprecated`, `Removed`, `Fixed` and `Security`. Leave out the empty headings. Put the version and the release date first.
 4. Close `Write the release notes` when the user agrees.
@@ -74,6 +77,10 @@ The release project is a `phase` under the product's project. Read the parent wi
   - For a subtask, set `parentId`. A subtask uses its parent's board. You cannot change the parent later.
 - **Change status:** call `platform.Task.get` and read `nextTransitions`. Then call `platform.Task.update` with `id` and `updateTask: { transitionId }`. Some status changes need two transitions. If no transition goes to the status, tell the user.
 - **Add a comment:** `platform.Task.addComment`.
+- **Link a story to the release:**
+  1. Find the link type: `hydra.Resource.linkTypeSearch` with `linkTypeSearchFilter: { name: "taskcontributestotask" }`. Use its `id`. Its `fromLinkType` is `contributes_to` and its `toLinkType` is `contributed_to_by`.
+  2. Call `hydra.Resource.linkResources` with `id` set to the story task id, and `createResourceLink1: { linkType: <link type id>, toResource: <release task id> }`. The story then contributes to the release.
+- **List the stories of the release:** `hydra.Resource.listResourceLinks` with the release task `id`. Keep the links of type `contributes_to` whose other end is a `pmStory` task.
 - **Move a task to another board:** `platform.Task.moveToBoard`. The target board must allow the task's activity.
 
 ### Notes and Documents
